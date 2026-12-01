@@ -1,6 +1,6 @@
 {
-  "lastUpdated": 1796114833529,
-  "lastUpdatedTimestamp": "2026-12-01T08:47:13.529Z",
+  "lastUpdated": 1796115358543,
+  "lastUpdatedTimestamp": "2026-12-01T08:55:58.543Z",
   "data": {
     "GLMR___native_staking___moonbeam": {
       "group": "GLMR-Moonbeam",
@@ -149,7 +149,7 @@
         "unstakingPeriod": 336,
         "inflation": 7.049916432758077
       },
-      "lastUpdated": 1796114775904
+      "lastUpdated": 1796115298601
     },
     "AZERO___nomination_pool___aleph": {
       "group": "AZERO-AlephZero",
@@ -197,7 +197,7 @@
         "unstakingPeriod": 336,
         "inflation": 7.049916432758077
       },
-      "lastUpdated": 1796114775505
+      "lastUpdated": 1796115298597
     },
     "ASTR___native_staking___astar": {
       "group": "ASTR-Astar",
@@ -1165,7 +1165,7 @@
         "unstakingPeriod": 672,
         "inflation": 6.644845000000001
       },
-      "lastUpdated": 1796114779839
+      "lastUpdated": 1796115301011
     },
     "CAPS___native_staking___ternoa": {
       "group": "CAPS-Ternoa",
@@ -1214,7 +1214,7 @@
         "inflation": 2.8823800000000004
       },
       "maxPoolMembers": 256,
-      "lastUpdated": 1796114776322
+      "lastUpdated": 1796115300915
     },
     "PEN___native_staking___pendulum": {
       "group": "pendulum-NATIVE-PEN",
@@ -1260,7 +1260,7 @@
         "unstakingPeriod": 168
       },
       "maxPoolMembers": 40,
-      "lastUpdated": 1796114779253
+      "lastUpdated": 1796115303764
     },
     "KMA___native_staking___calamari_test": {
       "group": "calamari_test-NATIVE-KMA",
@@ -1402,7 +1402,7 @@
         "unstakingPeriod": 168,
         "inflation": 5.1214375
       },
-      "lastUpdated": 1796114779208
+      "lastUpdated": 1796115303630
     },
     "VARA___nomination_pool___vara_network": {
       "group": "vara_network-NATIVE-VARA",
@@ -1451,7 +1451,7 @@
         "inflation": 5.1214375
       },
       "maxPoolMembers": 50000,
-      "lastUpdated": 1796114779026
+      "lastUpdated": 1796115303526
     },
     "MANTA___native_staking___manta_network": {
       "group": "MANTA-MantaAtlantic",
@@ -1888,7 +1888,7 @@
         "unstakingPeriod": 672,
         "inflation": 3.639088
       },
-      "lastUpdated": 1796114775935
+      "lastUpdated": 1796115303618
     },
     "AVAIL___nomination_pool___avail_mainnet": {
       "group": "AVAIL-Avail",
@@ -1937,7 +1937,7 @@
         "inflation": 3.639088
       },
       "maxPoolMembers": 5000,
-      "lastUpdated": 1796114775849
+      "lastUpdated": 1796115303604
     },
     "DENTX___native_staking___dentnet": {
       "group": "dentnet-NATIVE-DENTX",
@@ -2051,8 +2051,8 @@
           "claimReward": true,
           "changeValidator": true
         },
-        "description": "Start staking with just 0.01 TAO",
-        "minValidate": "10000000"
+        "description": "Start staking with just 0.002 TAO",
+        "minValidate": "2000000"
       },
       "statistic": {
         "assetEarning": [
@@ -2063,17 +2063,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "10000000",
+          "join": "2000000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 0,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5587646906542780",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "5599400678059644",
+        "totalApy": 5.572209293675376,
+        "upToApr": 5.572209293675376
       },
-      "lastUpdated": 1796049037014
+      "lastUpdated": 1796115332633
     },
     "CERE___native_staking___cere": {
       "group": "CERE-CereNetwork",
@@ -2121,7 +2122,7 @@
         "unstakingPeriod": 72,
         "inflation": 3.3673300000000004
       },
-      "lastUpdated": 1796114781330
+      "lastUpdated": 1796115306298
     },
     "CERE___nomination_pool___cere": {
       "group": "CERE-CereNetwork",
@@ -2170,7 +2171,7 @@
         "inflation": 3.3673300000000004
       },
       "maxPoolMembers": 32,
-      "lastUpdated": 1796114781331
+      "lastUpdated": 1796115306299
     },
     "ANLOG___nomination_pool___analog_timechain": {
       "group": "ANLOG-Analog",
@@ -2218,7 +2219,7 @@
         "unstakingPeriod": 504,
         "inflation": 2.52052
       },
-      "lastUpdated": 1796114782805
+      "lastUpdated": 1796115304056
     },
     "MUSE___native_staking___muse_testnet": {
       "group": "muse_testnet-NATIVE-MUSE",
@@ -2305,10 +2306,10 @@
         "era": 1928,
         "eraTime": 24,
         "unstakingPeriod": 0,
-        "totalApy": 92.07492764037998
+        "totalApy": 92.07488501550775
       },
       "maxPoolMembers": 200000,
-      "lastUpdated": 1796100923729
+      "lastUpdated": 1796115302628
     },
     "TAO___native_staking___bittensor_testnet": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2354,7 +2355,7 @@
         "tvl": "3414383134265470",
         "totalApy": 0
       },
-      "lastUpdated": 1796114807883
+      "lastUpdated": 1796115333984
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_01": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2403,9 +2404,9 @@
         "unstakingPeriod": 0,
         "tvl": "197736869335",
         "totalApy": 0,
-        "upToApr": 84.01546046365662
+        "upToApr": 84.01219604282629
       },
-      "lastUpdated": 1796114809261
+      "lastUpdated": 1796115335017
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_02": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2456,7 +2457,7 @@
         "totalApy": 0,
         "upToApr": 53.42020886718697
       },
-      "lastUpdated": 1796114809262
+      "lastUpdated": 1796115335018
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_03": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2503,11 +2504,11 @@
         "eraTime": 0.33,
         "era": 0,
         "unstakingPeriod": 0,
-        "tvl": "216239791214423",
-        "totalApy": 0.0014024,
+        "tvl": "216239791831499",
+        "totalApy": 0.0014025,
         "upToApr": 42.39328407453439
       },
-      "lastUpdated": 1796114809262
+      "lastUpdated": 1796115335019
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_04": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2556,9 +2557,9 @@
         "unstakingPeriod": 0,
         "tvl": "959748071190",
         "totalApy": 0,
-        "upToApr": 64.93225391611774
+        "upToApr": 64.93012883109638
       },
-      "lastUpdated": 1796114809263
+      "lastUpdated": 1796115335020
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_05": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2607,9 +2608,9 @@
         "unstakingPeriod": 0,
         "tvl": "1186300663232",
         "totalApy": 0,
-        "upToApr": 46.073143956153146
+        "upToApr": 46.07207659965841
       },
-      "lastUpdated": 1796114809263
+      "lastUpdated": 1796115335020
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_06": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2658,9 +2659,9 @@
         "unstakingPeriod": 0,
         "tvl": "634662357659",
         "totalApy": 0,
-        "upToApr": 46.670528912285825
+        "upToApr": 46.6694318970463
       },
-      "lastUpdated": 1796114809264
+      "lastUpdated": 1796115335021
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_07": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2709,9 +2710,9 @@
         "unstakingPeriod": 0,
         "tvl": "580623113202",
         "totalApy": 0,
-        "upToApr": 41.653468098284904
+        "upToApr": 41.65249843964807
       },
-      "lastUpdated": 1796114809264
+      "lastUpdated": 1796115335022
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_08": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2760,9 +2761,9 @@
         "unstakingPeriod": 0,
         "tvl": "1016718214114",
         "totalApy": 0,
-        "upToApr": 41.96535842248322
+        "upToApr": 41.9643741588655
       },
-      "lastUpdated": 1796114809265
+      "lastUpdated": 1796115335022
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_09": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2811,9 +2812,9 @@
         "unstakingPeriod": 0,
         "tvl": "16362876418944",
         "totalApy": 0,
-        "upToApr": 38.144868769392595
+        "upToApr": 38.14405527327091
       },
-      "lastUpdated": 1796114809266
+      "lastUpdated": 1796115335025
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_10": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2862,9 +2863,9 @@
         "unstakingPeriod": 0,
         "tvl": "858019191206",
         "totalApy": 0,
-        "upToApr": 40.087451614245595
+        "upToApr": 40.08654479836807
       },
-      "lastUpdated": 1796114809266
+      "lastUpdated": 1796115335026
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_11": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2915,7 +2916,7 @@
         "totalApy": 0,
         "upToApr": 0
       },
-      "lastUpdated": 1796114809267
+      "lastUpdated": 1796115335026
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_12": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -2966,7 +2967,7 @@
         "totalApy": 0,
         "upToApr": 45.46111336551705
       },
-      "lastUpdated": 1796114809267
+      "lastUpdated": 1796115335027
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_13": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3013,11 +3014,11 @@
         "eraTime": 0.33,
         "era": 0,
         "unstakingPeriod": 0,
-        "tvl": "92901790914665",
+        "tvl": "92901790950789",
         "totalApy": 0.0000821,
         "upToApr": 44.76738163722834
       },
-      "lastUpdated": 1796114809268
+      "lastUpdated": 1796115335027
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_14": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3068,7 +3069,7 @@
         "totalApy": 0,
         "upToApr": 49.87253759673643
       },
-      "lastUpdated": 1796114809268
+      "lastUpdated": 1796115335028
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_15": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3119,7 +3120,7 @@
         "totalApy": 0,
         "upToApr": 53.766786722875395
       },
-      "lastUpdated": 1796114809269
+      "lastUpdated": 1796115335029
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_16": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3166,11 +3167,11 @@
         "eraTime": 1.2,
         "era": 0,
         "unstakingPeriod": 0,
-        "tvl": "2906239282383",
-        "totalApy": 0.0205928,
+        "tvl": "2906248343375",
+        "totalApy": 0.0205936,
         "upToApr": 94.84403291749925
       },
-      "lastUpdated": 1796114809269
+      "lastUpdated": 1796115335029
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_17": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3217,11 +3218,11 @@
         "eraTime": 1.2,
         "era": 0,
         "unstakingPeriod": 0,
-        "tvl": "386569446229",
+        "tvl": "386569471177",
         "totalApy": 0.0000567,
         "upToApr": 100.26514260834136
       },
-      "lastUpdated": 1796114809270
+      "lastUpdated": 1796115335030
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_18": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3270,9 +3271,9 @@
         "unstakingPeriod": 0,
         "tvl": "686251372449",
         "totalApy": 0,
-        "upToApr": 61.935572991912615
+        "upToApr": 61.93364271332453
       },
-      "lastUpdated": 1796114809271
+      "lastUpdated": 1796115335030
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_19": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3319,11 +3320,11 @@
         "eraTime": 1.2,
         "era": 0,
         "unstakingPeriod": 0,
-        "tvl": "153255483627",
+        "tvl": "153255499159",
         "totalApy": 0.0000353,
-        "upToApr": 161.88323199335613
+        "upToApr": 161.8703835606732
       },
-      "lastUpdated": 1796114809271
+      "lastUpdated": 1796115335031
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_20": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3372,9 +3373,9 @@
         "unstakingPeriod": 0,
         "tvl": "816406552058",
         "totalApy": 0,
-        "upToApr": 49.016814936710816
+        "upToApr": 49.015471825459116
       },
-      "lastUpdated": 1796114809272
+      "lastUpdated": 1796115335031
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_21": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3425,7 +3426,7 @@
         "totalApy": 0,
         "upToApr": 46.372305872771136
       },
-      "lastUpdated": 1796114809272
+      "lastUpdated": 1796115335032
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_22": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3472,11 +3473,11 @@
         "eraTime": 1.2,
         "era": 0,
         "unstakingPeriod": 0,
-        "tvl": "1069438285809",
+        "tvl": "1069438485569",
         "totalApy": 0.000454,
-        "upToApr": 101.61910053854592
+        "upToApr": 101.61709258244393
       },
-      "lastUpdated": 1796114809273
+      "lastUpdated": 1796115335032
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_23": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3525,9 +3526,9 @@
         "unstakingPeriod": 0,
         "tvl": "794131427618",
         "totalApy": 0,
-        "upToApr": 50.63145921754296
+        "upToApr": 50.630169041775275
       },
-      "lastUpdated": 1796114809273
+      "lastUpdated": 1796115335033
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_24": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3576,9 +3577,9 @@
         "unstakingPeriod": 0,
         "tvl": "711862931969",
         "totalApy": 0,
-        "upToApr": 49.64596303832404
+        "upToApr": 49.6445852632522
       },
-      "lastUpdated": 1796114809274
+      "lastUpdated": 1796115335033
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_25": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3629,7 +3630,7 @@
         "totalApy": 0,
         "upToApr": 41.990695882994686
       },
-      "lastUpdated": 1796114809275
+      "lastUpdated": 1796115335034
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_26": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3676,11 +3677,11 @@
         "eraTime": 1.2,
         "era": 0,
         "unstakingPeriod": 0,
-        "tvl": "2761886979441",
-        "totalApy": 0.0141417,
+        "tvl": "2761893201711",
+        "totalApy": 0.0141414,
         "upToApr": 101.04073161945504
       },
-      "lastUpdated": 1796114809275
+      "lastUpdated": 1796115335034
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_27": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3729,9 +3730,9 @@
         "unstakingPeriod": 0,
         "tvl": "654225843333",
         "totalApy": 0,
-        "upToApr": 49.472781435560016
+        "upToApr": 49.471412610085004
       },
-      "lastUpdated": 1796114809276
+      "lastUpdated": 1796115335035
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_28": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3782,7 +3783,7 @@
         "totalApy": 0,
         "upToApr": 100.9487652257256
       },
-      "lastUpdated": 1796114809276
+      "lastUpdated": 1796115335035
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_29": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3833,7 +3834,7 @@
         "totalApy": 0,
         "upToApr": 0
       },
-      "lastUpdated": 1796114809277
+      "lastUpdated": 1796115335036
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_30": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3884,7 +3885,7 @@
         "totalApy": 0,
         "upToApr": 0
       },
-      "lastUpdated": 1796114809277
+      "lastUpdated": 1796115335036
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_31": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3931,11 +3932,11 @@
         "eraTime": 1.2,
         "era": 0,
         "unstakingPeriod": 0,
-        "tvl": "5310770974553",
-        "totalApy": 0.0472751,
-        "upToApr": 125.07032183144877
+        "tvl": "5310791775489",
+        "totalApy": 0.0472748,
+        "upToApr": 125.0496243979989
       },
-      "lastUpdated": 1796114809278
+      "lastUpdated": 1796115335037
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_32": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -3986,7 +3987,7 @@
         "totalApy": 0,
         "upToApr": 44.53654728160516
       },
-      "lastUpdated": 1796114809278
+      "lastUpdated": 1796115335038
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_33": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4037,7 +4038,7 @@
         "totalApy": 0,
         "upToApr": 50.09968245613715
       },
-      "lastUpdated": 1796114809279
+      "lastUpdated": 1796115335038
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_34": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4086,9 +4087,9 @@
         "unstakingPeriod": 0,
         "tvl": "629207785485",
         "totalApy": 0,
-        "upToApr": 50.00697321745069
+        "upToApr": 50.00557429381676
       },
-      "lastUpdated": 1796114809280
+      "lastUpdated": 1796115335039
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_35": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4137,9 +4138,9 @@
         "unstakingPeriod": 0,
         "tvl": "601864355103",
         "totalApy": 0,
-        "upToApr": 50.521785016425866
+        "upToApr": 50.520357110733826
       },
-      "lastUpdated": 1796114809280
+      "lastUpdated": 1796115335040
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_36": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4190,7 +4191,7 @@
         "totalApy": 0,
         "upToApr": 50.37007635361843
       },
-      "lastUpdated": 1796114809281
+      "lastUpdated": 1796115335040
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_37": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4241,7 +4242,7 @@
         "totalApy": 0,
         "upToApr": 107.54630265484069
       },
-      "lastUpdated": 1796114809281
+      "lastUpdated": 1796115335041
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_38": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4292,7 +4293,7 @@
         "totalApy": 0,
         "upToApr": 44.5793790801708
       },
-      "lastUpdated": 1796114809282
+      "lastUpdated": 1796115335041
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_39": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4343,7 +4344,7 @@
         "totalApy": 0,
         "upToApr": 42.17101050250946
       },
-      "lastUpdated": 1796114809282
+      "lastUpdated": 1796115335042
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_40": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4394,7 +4395,7 @@
         "totalApy": 0,
         "upToApr": 48.561462090150464
       },
-      "lastUpdated": 1796114809283
+      "lastUpdated": 1796115335043
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_41": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4443,9 +4444,9 @@
         "unstakingPeriod": 0,
         "tvl": "898583013645",
         "totalApy": 0,
-        "upToApr": 42.386763402187675
+        "upToApr": 42.3857592477793
       },
-      "lastUpdated": 1796114809283
+      "lastUpdated": 1796115335043
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_42": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4494,9 +4495,9 @@
         "unstakingPeriod": 0,
         "tvl": "789487401092",
         "totalApy": 0,
-        "upToApr": 42.368804378003794
+        "upToApr": 42.36780076368727
       },
-      "lastUpdated": 1796114809284
+      "lastUpdated": 1796115335044
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_43": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4547,7 +4548,7 @@
         "totalApy": 0,
         "upToApr": 50.32922343953463
       },
-      "lastUpdated": 1796114809285
+      "lastUpdated": 1796115335045
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_44": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4598,7 +4599,7 @@
         "totalApy": 0,
         "upToApr": 0
       },
-      "lastUpdated": 1796114809285
+      "lastUpdated": 1796115335045
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_45": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4647,9 +4648,9 @@
         "unstakingPeriod": 0,
         "tvl": "588700010129",
         "totalApy": 0,
-        "upToApr": 50.50637590656339
+        "upToApr": 50.504949212105544
       },
-      "lastUpdated": 1796114809286
+      "lastUpdated": 1796115335046
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_46": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4700,7 +4701,7 @@
         "totalApy": 0,
         "upToApr": 50.59467259658622
       },
-      "lastUpdated": 1796114809286
+      "lastUpdated": 1796115335047
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_47": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4751,7 +4752,7 @@
         "totalApy": 0,
         "upToApr": 49.76614001810014
       },
-      "lastUpdated": 1796114809289
+      "lastUpdated": 1796115335047
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_48": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4800,9 +4801,9 @@
         "unstakingPeriod": 0,
         "tvl": "596379221766",
         "totalApy": 0,
-        "upToApr": 50.523428357244526
+        "upToApr": 50.522000709278146
       },
-      "lastUpdated": 1796114809290
+      "lastUpdated": 1796115335048
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_49": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4853,7 +4854,7 @@
         "totalApy": 0,
         "upToApr": 49.74133026711843
       },
-      "lastUpdated": 1796114809290
+      "lastUpdated": 1796115335049
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_50": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4904,7 +4905,7 @@
         "totalApy": 0,
         "upToApr": 50.300981686765
       },
-      "lastUpdated": 1796114809291
+      "lastUpdated": 1796115335049
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_51": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -4955,7 +4956,7 @@
         "totalApy": 0,
         "upToApr": 50.03208214160697
       },
-      "lastUpdated": 1796114809292
+      "lastUpdated": 1796115335050
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_52": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5004,9 +5005,9 @@
         "unstakingPeriod": 0,
         "tvl": "600265524877",
         "totalApy": 0,
-        "upToApr": 50.643610445602306
+        "upToApr": 50.642176041591554
       },
-      "lastUpdated": 1796114809292
+      "lastUpdated": 1796115335051
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_53": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5055,9 +5056,9 @@
         "unstakingPeriod": 0,
         "tvl": "589376543456",
         "totalApy": 0,
-        "upToApr": 50.62115311407054
+        "upToApr": 50.61971946454105
       },
-      "lastUpdated": 1796114809293
+      "lastUpdated": 1796115335051
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_54": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5106,9 +5107,9 @@
         "unstakingPeriod": 0,
         "tvl": "805183213494",
         "totalApy": 0,
-        "upToApr": 42.03864602687021
+        "upToApr": 42.03765804163737
       },
-      "lastUpdated": 1796114809293
+      "lastUpdated": 1796115335053
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_55": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5159,7 +5160,7 @@
         "totalApy": 0,
         "upToApr": 50.510908741161245
       },
-      "lastUpdated": 1796114809294
+      "lastUpdated": 1796115335053
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_56": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5210,7 +5211,7 @@
         "totalApy": 0,
         "upToApr": 50.53997433160377
       },
-      "lastUpdated": 1796114809294
+      "lastUpdated": 1796115335054
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_57": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5261,7 +5262,7 @@
         "totalApy": 0,
         "upToApr": 50.29751325463312
       },
-      "lastUpdated": 1796114809295
+      "lastUpdated": 1796115335054
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_58": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5312,7 +5313,7 @@
         "totalApy": 0,
         "upToApr": 50.503391479007064
       },
-      "lastUpdated": 1796114809296
+      "lastUpdated": 1796115335055
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_59": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5361,9 +5362,9 @@
         "unstakingPeriod": 0,
         "tvl": "584993000859",
         "totalApy": 0,
-        "upToApr": 50.74499828210328
+        "upToApr": 50.7435580189484
       },
-      "lastUpdated": 1796114809296
+      "lastUpdated": 1796115335055
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_60": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5414,7 +5415,7 @@
         "totalApy": 0,
         "upToApr": 50.290313399457695
       },
-      "lastUpdated": 1796114809297
+      "lastUpdated": 1796115335056
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_61": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5465,7 +5466,7 @@
         "totalApy": 0,
         "upToApr": 42.069491671215445
       },
-      "lastUpdated": 1796114809297
+      "lastUpdated": 1796115335057
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_62": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5516,7 +5517,7 @@
         "totalApy": 0,
         "upToApr": 49.10803331980615
       },
-      "lastUpdated": 1796114809298
+      "lastUpdated": 1796115335057
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_63": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5567,7 +5568,7 @@
         "totalApy": 0,
         "upToApr": 50.02159502379243
       },
-      "lastUpdated": 1796114809298
+      "lastUpdated": 1796115335058
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_64": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5618,7 +5619,7 @@
         "totalApy": 0,
         "upToApr": 61.0562144730993
       },
-      "lastUpdated": 1796114809299
+      "lastUpdated": 1796115335058
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_65": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5669,7 +5670,7 @@
         "totalApy": 0,
         "upToApr": 44.914442771858496
       },
-      "lastUpdated": 1796114809299
+      "lastUpdated": 1796115335059
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_66": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5720,7 +5721,7 @@
         "totalApy": 0,
         "upToApr": 35.57351973443069
       },
-      "lastUpdated": 1796114809300
+      "lastUpdated": 1796115335059
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_67": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5771,7 +5772,7 @@
         "totalApy": 0,
         "upToApr": 55.34248421684931
       },
-      "lastUpdated": 1796114809301
+      "lastUpdated": 1796115335060
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_68": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5818,11 +5819,11 @@
         "eraTime": 1.2,
         "era": 0,
         "unstakingPeriod": 0,
-        "tvl": "526117714822",
+        "tvl": "526117800314",
         "totalApy": 0.0001943,
         "upToApr": 97.36099475591575
       },
-      "lastUpdated": 1796114809301
+      "lastUpdated": 1796115335060
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_69": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5873,7 +5874,7 @@
         "totalApy": 0,
         "upToApr": 49.74541792934565
       },
-      "lastUpdated": 1796114809302
+      "lastUpdated": 1796115335061
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_70": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5924,7 +5925,7 @@
         "totalApy": 0,
         "upToApr": 50.50663350880784
       },
-      "lastUpdated": 1796114809302
+      "lastUpdated": 1796115335061
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_71": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -5975,7 +5976,7 @@
         "totalApy": 0,
         "upToApr": 50.68858826801556
       },
-      "lastUpdated": 1796114809303
+      "lastUpdated": 1796115335062
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_72": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6026,7 +6027,7 @@
         "totalApy": 0,
         "upToApr": 50.76924910603263
       },
-      "lastUpdated": 1796114809303
+      "lastUpdated": 1796115335062
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_73": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6077,7 +6078,7 @@
         "totalApy": 0,
         "upToApr": 50.569731939780006
       },
-      "lastUpdated": 1796114809304
+      "lastUpdated": 1796115335063
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_74": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6128,7 +6129,7 @@
         "totalApy": 0,
         "upToApr": 44.79771936855116
       },
-      "lastUpdated": 1796114809304
+      "lastUpdated": 1796115335063
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_75": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6179,7 +6180,7 @@
         "totalApy": 0,
         "upToApr": 50.48650549004394
       },
-      "lastUpdated": 1796114809305
+      "lastUpdated": 1796115335064
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_76": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6230,7 +6231,7 @@
         "totalApy": 0,
         "upToApr": 43.55160064403254
       },
-      "lastUpdated": 1796114809306
+      "lastUpdated": 1796115335064
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_77": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6281,7 +6282,7 @@
         "totalApy": 0,
         "upToApr": 50.63120812229259
       },
-      "lastUpdated": 1796114809306
+      "lastUpdated": 1796115335065
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_78": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6332,7 +6333,7 @@
         "totalApy": 0,
         "upToApr": 41.63280619576413
       },
-      "lastUpdated": 1796114809307
+      "lastUpdated": 1796115335066
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_79": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6383,7 +6384,7 @@
         "totalApy": 0,
         "upToApr": 50.3980103838859
       },
-      "lastUpdated": 1796114809307
+      "lastUpdated": 1796115335066
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_80": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6434,7 +6435,7 @@
         "totalApy": 0,
         "upToApr": 42.88660023154863
       },
-      "lastUpdated": 1796114809308
+      "lastUpdated": 1796115335067
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_81": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6485,7 +6486,7 @@
         "totalApy": 0,
         "upToApr": 50.59345772949535
       },
-      "lastUpdated": 1796114809308
+      "lastUpdated": 1796115335067
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_82": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6536,7 +6537,7 @@
         "totalApy": 0,
         "upToApr": 50.5302289644165
       },
-      "lastUpdated": 1796114809309
+      "lastUpdated": 1796115335068
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_83": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6587,7 +6588,7 @@
         "totalApy": 0,
         "upToApr": 50.38734144051943
       },
-      "lastUpdated": 1796114809309
+      "lastUpdated": 1796115335069
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_84": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6638,7 +6639,7 @@
         "totalApy": 0,
         "upToApr": 50.73998460933551
       },
-      "lastUpdated": 1796114809310
+      "lastUpdated": 1796115335069
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_85": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6689,7 +6690,7 @@
         "totalApy": 0,
         "upToApr": 51.95973953808204
       },
-      "lastUpdated": 1796114809311
+      "lastUpdated": 1796115335070
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_86": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6740,7 +6741,7 @@
         "totalApy": 0,
         "upToApr": 50.71508394508504
       },
-      "lastUpdated": 1796114809311
+      "lastUpdated": 1796115335070
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_87": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6791,7 +6792,7 @@
         "totalApy": 0,
         "upToApr": 45.49563164050332
       },
-      "lastUpdated": 1796114809312
+      "lastUpdated": 1796115335071
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_88": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6842,7 +6843,7 @@
         "totalApy": 0,
         "upToApr": 46.66971186974902
       },
-      "lastUpdated": 1796114809312
+      "lastUpdated": 1796115335072
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_89": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6893,7 +6894,7 @@
         "totalApy": 0,
         "upToApr": 40.68131305702883
       },
-      "lastUpdated": 1796114809313
+      "lastUpdated": 1796115335072
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_90": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6944,7 +6945,7 @@
         "totalApy": 0,
         "upToApr": 50.586589306504834
       },
-      "lastUpdated": 1796114809313
+      "lastUpdated": 1796115335073
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_91": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -6995,7 +6996,7 @@
         "totalApy": 0,
         "upToApr": 47.95846794839184
       },
-      "lastUpdated": 1796114809314
+      "lastUpdated": 1796115335074
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_92": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -7046,7 +7047,7 @@
         "totalApy": 0,
         "upToApr": 48.09563437116833
       },
-      "lastUpdated": 1796114809314
+      "lastUpdated": 1796115335074
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_93": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -7097,7 +7098,7 @@
         "totalApy": 0,
         "upToApr": 45.47554910889413
       },
-      "lastUpdated": 1796114809315
+      "lastUpdated": 1796115335075
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_94": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -7148,7 +7149,7 @@
         "totalApy": 0,
         "upToApr": 50.57958660617429
       },
-      "lastUpdated": 1796114809316
+      "lastUpdated": 1796115335076
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_95": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -7199,7 +7200,7 @@
         "totalApy": 0,
         "upToApr": 50.71301278859396
       },
-      "lastUpdated": 1796114809316
+      "lastUpdated": 1796115335076
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_96": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -7250,7 +7251,7 @@
         "totalApy": 0,
         "upToApr": 42.02285766089371
       },
-      "lastUpdated": 1796114809317
+      "lastUpdated": 1796115335077
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_97": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -7301,7 +7302,7 @@
         "totalApy": 0,
         "upToApr": 46.73660167722766
       },
-      "lastUpdated": 1796114809317
+      "lastUpdated": 1796115335077
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_98": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -7352,7 +7353,7 @@
         "totalApy": 0,
         "upToApr": 38.92317996995771
       },
-      "lastUpdated": 1796114809318
+      "lastUpdated": 1796115335078
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_99": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -7403,7 +7404,7 @@
         "totalApy": 0,
         "upToApr": 50.46737178262374
       },
-      "lastUpdated": 1796114809318
+      "lastUpdated": 1796115335079
     },
     "TAO___subnet_staking___bittensor_testnet__subnet_100": {
       "group": "bittensor_testnet-NATIVE-TAO",
@@ -7454,7 +7455,7 @@
         "totalApy": 0,
         "upToApr": 44.47319982612386
       },
-      "lastUpdated": 1796114809319
+      "lastUpdated": 1796115335080
     },
     "TAO___subnet_staking___bittensor__subnet_01": {
       "group": "bittensor-NATIVE-TAO",
@@ -7483,7 +7484,7 @@
           "netuid": 1,
           "subnetSymbol": "α"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -7494,17 +7495,18 @@
         "maxCandidatePerFarmer": 128,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 0.33,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "20878262704938",
-        "totalApy": 0.0136989
+        "unstakingPeriod": 0,
+        "tvl": "20754840716999",
+        "totalApy": 0.0508895,
+        "upToApr": 63.22028225716585
       },
-      "lastUpdated": 1796049033026
+      "lastUpdated": 1796115332959
     },
     "TAO___subnet_staking___bittensor__subnet_02": {
       "group": "bittensor-NATIVE-TAO",
@@ -7533,7 +7535,7 @@
           "netuid": 2,
           "subnetSymbol": "β"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -7544,17 +7546,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "7841677970896",
-        "totalApy": 0.0000713
+        "unstakingPeriod": 0,
+        "tvl": "7700985291982",
+        "totalApy": 0.0000435,
+        "upToApr": 38.6910984930565
       },
-      "lastUpdated": 1796049033027
+      "lastUpdated": 1796115332960
     },
     "TAO___subnet_staking___bittensor__subnet_03": {
       "group": "bittensor-NATIVE-TAO",
@@ -7583,7 +7586,7 @@
           "netuid": 3,
           "subnetSymbol": "γ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -7594,17 +7597,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "63492508624600",
-        "totalApy": 0.2275783
+        "unstakingPeriod": 0,
+        "tvl": "63426229734871",
+        "totalApy": 0.227248,
+        "upToApr": 47.65319687839708
       },
-      "lastUpdated": 1796049033027
+      "lastUpdated": 1796115332961
     },
     "TAO___subnet_staking___bittensor__subnet_04": {
       "group": "bittensor-NATIVE-TAO",
@@ -7633,7 +7637,7 @@
           "netuid": 4,
           "subnetSymbol": "δ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -7644,17 +7648,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "136119742550543",
-        "totalApy": 0.6621953
+        "unstakingPeriod": 0,
+        "tvl": "136605583151344",
+        "totalApy": 0.6672632,
+        "upToApr": 33.22447081257697
       },
-      "lastUpdated": 1796049033028
+      "lastUpdated": 1796115332962
     },
     "TAO___subnet_staking___bittensor__subnet_05": {
       "group": "bittensor-NATIVE-TAO",
@@ -7683,7 +7688,7 @@
           "netuid": 5,
           "subnetSymbol": "ε"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -7694,17 +7699,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "33307773223937",
-        "totalApy": 0.1642437
+        "unstakingPeriod": 0,
+        "tvl": "33209562064105",
+        "totalApy": 0.1633573,
+        "upToApr": 55.04508729934633
       },
-      "lastUpdated": 1796049033028
+      "lastUpdated": 1796115332964
     },
     "TAO___subnet_staking___bittensor__subnet_06": {
       "group": "bittensor-NATIVE-TAO",
@@ -7733,7 +7739,7 @@
           "netuid": 6,
           "subnetSymbol": "ζ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -7744,17 +7750,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "6788741298969",
-        "totalApy": 0.008315
+        "unstakingPeriod": 0,
+        "tvl": "6764328419707",
+        "totalApy": 0.0086718,
+        "upToApr": 39.35755039274454
       },
-      "lastUpdated": 1796049033029
+      "lastUpdated": 1796115332965
     },
     "TAO___subnet_staking___bittensor__subnet_07": {
       "group": "bittensor-NATIVE-TAO",
@@ -7783,7 +7790,7 @@
           "netuid": 7,
           "subnetSymbol": "η"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -7794,17 +7801,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "378841327506",
-        "totalApy": 0.2809923
+        "unstakingPeriod": 0,
+        "tvl": "378241330068",
+        "totalApy": 0.3231468,
+        "upToApr": 239.7381521981208
       },
-      "lastUpdated": 1796049033029
+      "lastUpdated": 1796115332966
     },
     "TAO___subnet_staking___bittensor__subnet_08": {
       "group": "bittensor-NATIVE-TAO",
@@ -7833,7 +7841,7 @@
           "netuid": 8,
           "subnetSymbol": "θ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -7844,17 +7852,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "95334602969653",
-        "totalApy": 0.5000157
+        "unstakingPeriod": 0,
+        "tvl": "95601739550237",
+        "totalApy": 0.5030389,
+        "upToApr": 43.320323640565256
       },
-      "lastUpdated": 1796049033030
+      "lastUpdated": 1796115332966
     },
     "TAO___subnet_staking___bittensor__subnet_09": {
       "group": "bittensor-NATIVE-TAO",
@@ -7883,7 +7892,7 @@
           "netuid": 9,
           "subnetSymbol": "ι"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -7894,17 +7903,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "54307467020683",
-        "totalApy": 0.3157886
+        "unstakingPeriod": 0,
+        "tvl": "54262103974702",
+        "totalApy": 0.3153793,
+        "upToApr": 34.482121287124784
       },
-      "lastUpdated": 1796049033031
+      "lastUpdated": 1796115332967
     },
     "TAO___subnet_staking___bittensor__subnet_10": {
       "group": "bittensor-NATIVE-TAO",
@@ -7933,7 +7943,7 @@
           "netuid": 10,
           "subnetSymbol": "Ⱂ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -7944,17 +7954,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "11639354270245",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "11561892551893",
+        "totalApy": 0,
+        "upToApr": 54.086034632584
       },
-      "lastUpdated": 1796049033031
+      "lastUpdated": 1796115332968
     },
     "TAO___subnet_staking___bittensor__subnet_11": {
       "group": "bittensor-NATIVE-TAO",
@@ -7983,7 +7994,7 @@
           "netuid": 11,
           "subnetSymbol": "λ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -7994,17 +8005,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "20466751538869",
-        "totalApy": 0.1029651
+        "unstakingPeriod": 0,
+        "tvl": "20192634821997",
+        "totalApy": 0.100269,
+        "upToApr": 40.64369198450006
       },
-      "lastUpdated": 1796049033031
+      "lastUpdated": 1796115332968
     },
     "TAO___subnet_staking___bittensor__subnet_12": {
       "group": "bittensor-NATIVE-TAO",
@@ -8033,7 +8045,7 @@
           "netuid": 12,
           "subnetSymbol": "μ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8044,17 +8056,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "13030119820599",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "12856827894665",
+        "totalApy": 0,
+        "upToApr": 49.44101668941786
       },
-      "lastUpdated": 1796049033032
+      "lastUpdated": 1796115332969
     },
     "TAO___subnet_staking___bittensor__subnet_13": {
       "group": "bittensor-NATIVE-TAO",
@@ -8083,7 +8096,7 @@
           "netuid": 13,
           "subnetSymbol": "ν"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8094,17 +8107,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "16076612790068",
-        "totalApy": 0.0008414
+        "unstakingPeriod": 0,
+        "tvl": "15952910570487",
+        "totalApy": 0.0008221,
+        "upToApr": 76.6200196627098
       },
-      "lastUpdated": 1796049033032
+      "lastUpdated": 1796115332970
     },
     "TAO___subnet_staking___bittensor__subnet_14": {
       "group": "bittensor-NATIVE-TAO",
@@ -8133,7 +8147,7 @@
           "netuid": 14,
           "subnetSymbol": "ㄷ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8144,17 +8158,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "24695301661777",
-        "totalApy": 0.1134369
+        "unstakingPeriod": 0,
+        "tvl": "24604483297835",
+        "totalApy": 0.1126585,
+        "upToApr": 50.64915267052055
       },
-      "lastUpdated": 1796049033032
+      "lastUpdated": 1796115332970
     },
     "TAO___subnet_staking___bittensor__subnet_15": {
       "group": "bittensor-NATIVE-TAO",
@@ -8183,7 +8198,7 @@
           "netuid": 15,
           "subnetSymbol": "ο"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8194,17 +8209,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "13066044271842",
-        "totalApy": 0.406516
+        "unstakingPeriod": 0,
+        "tvl": "12872048168569",
+        "totalApy": 0.3931039,
+        "upToApr": 84.98794162210886
       },
-      "lastUpdated": 1796049033033
+      "lastUpdated": 1796115332972
     },
     "TAO___subnet_staking___bittensor__subnet_16": {
       "group": "bittensor-NATIVE-TAO",
@@ -8233,7 +8249,7 @@
           "netuid": 16,
           "subnetSymbol": "π"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8244,17 +8260,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "111980379915",
-        "totalApy": 0.0007343
+        "unstakingPeriod": 0,
+        "tvl": "110008494438",
+        "totalApy": 0.0007043,
+        "upToApr": 175.29104146138891
       },
-      "lastUpdated": 1796049033033
+      "lastUpdated": 1796115332973
     },
     "TAO___subnet_staking___bittensor__subnet_17": {
       "group": "bittensor-NATIVE-TAO",
@@ -8283,7 +8300,7 @@
           "netuid": 17,
           "subnetSymbol": "ρ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8294,17 +8311,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "21005234841158",
-        "totalApy": 0.0762953
+        "unstakingPeriod": 0,
+        "tvl": "20871379300854",
+        "totalApy": 0.0753714,
+        "upToApr": 41.57894025240512
       },
-      "lastUpdated": 1796049033034
+      "lastUpdated": 1796115332973
     },
     "TAO___subnet_staking___bittensor__subnet_18": {
       "group": "bittensor-NATIVE-TAO",
@@ -8333,7 +8351,7 @@
           "netuid": 18,
           "subnetSymbol": "σ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8344,17 +8362,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 6,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "8451916211351",
-        "totalApy": 0.0344203
+        "unstakingPeriod": 0,
+        "tvl": "8392354804933",
+        "totalApy": 0.0327254,
+        "upToApr": 78.77545176168088
       },
-      "lastUpdated": 1796049033034
+      "lastUpdated": 1796115332974
     },
     "TAO___subnet_staking___bittensor__subnet_19": {
       "group": "bittensor-NATIVE-TAO",
@@ -8383,7 +8402,7 @@
           "netuid": 19,
           "subnetSymbol": "t"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8394,17 +8413,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
         "eraTime": 24,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "28599648859549",
-        "totalApy": 0.1005736
+        "unstakingPeriod": 0,
+        "tvl": "28666517708909",
+        "totalApy": 0.1011062,
+        "upToApr": 62.41683614722804
       },
-      "lastUpdated": 1796049033035
+      "lastUpdated": 1796115332974
     },
     "TAO___subnet_staking___bittensor__subnet_20": {
       "group": "bittensor-NATIVE-TAO",
@@ -8433,7 +8453,7 @@
           "netuid": 20,
           "subnetSymbol": "υ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8444,17 +8464,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5568704573817",
-        "totalApy": 0.0057804
+        "unstakingPeriod": 0,
+        "tvl": "5529152092805",
+        "totalApy": 0.0058913,
+        "upToApr": 2.8808421788242025
       },
-      "lastUpdated": 1796049033035
+      "lastUpdated": 1796115332975
     },
     "TAO___subnet_staking___bittensor__subnet_21": {
       "group": "bittensor-NATIVE-TAO",
@@ -8483,7 +8504,7 @@
           "netuid": 21,
           "subnetSymbol": "φ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8494,17 +8515,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "6759394354049",
-        "totalApy": 0.0294424
+        "unstakingPeriod": 0,
+        "tvl": "6585790967303",
+        "totalApy": 0.026105,
+        "upToApr": 31.859365831904025
       },
-      "lastUpdated": 1796049033036
+      "lastUpdated": 1796115332976
     },
     "TAO___subnet_staking___bittensor__subnet_22": {
       "group": "bittensor-NATIVE-TAO",
@@ -8533,7 +8555,7 @@
           "netuid": 22,
           "subnetSymbol": "χ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8544,17 +8566,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "7083036424700",
-        "totalApy": 0.0077458
+        "unstakingPeriod": 0,
+        "tvl": "7071757779941",
+        "totalApy": 0.0080718,
+        "upToApr": 54.17366369491503
       },
-      "lastUpdated": 1796049033036
+      "lastUpdated": 1796115332976
     },
     "TAO___subnet_staking___bittensor__subnet_23": {
       "group": "bittensor-NATIVE-TAO",
@@ -8583,7 +8606,7 @@
           "netuid": 23,
           "subnetSymbol": "ψ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8594,17 +8617,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "8197815437822",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "8019643593363",
+        "totalApy": 0,
+        "upToApr": 28.541668966997687
       },
-      "lastUpdated": 1796049033037
+      "lastUpdated": 1796115332977
     },
     "TAO___subnet_staking___bittensor__subnet_24": {
       "group": "bittensor-NATIVE-TAO",
@@ -8633,7 +8657,7 @@
           "netuid": 24,
           "subnetSymbol": "ω"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8644,17 +8668,18 @@
         "maxCandidatePerFarmer": 1,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "15123786355503",
-        "totalApy": 0.1572881
+        "unstakingPeriod": 0,
+        "tvl": "14879897672704",
+        "totalApy": 0.1522557,
+        "upToApr": 27.911897889521054
       },
-      "lastUpdated": 1796049033037
+      "lastUpdated": 1796115332977
     },
     "TAO___subnet_staking___bittensor__subnet_25": {
       "group": "bittensor-NATIVE-TAO",
@@ -8683,7 +8708,7 @@
           "netuid": 25,
           "subnetSymbol": "א"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8694,17 +8719,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "10339648364574",
-        "totalApy": 0.0525024
+        "unstakingPeriod": 0,
+        "tvl": "10314330316650",
+        "totalApy": 0.0522683,
+        "upToApr": 34.41747850080965
       },
-      "lastUpdated": 1796049033037
+      "lastUpdated": 1796115332978
     },
     "TAO___subnet_staking___bittensor__subnet_26": {
       "group": "bittensor-NATIVE-TAO",
@@ -8733,7 +8759,7 @@
           "netuid": 26,
           "subnetSymbol": "ב"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8744,17 +8770,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "520494016899",
-        "totalApy": 0.760144
+        "unstakingPeriod": 0,
+        "tvl": "541908858704",
+        "totalApy": 0.7362428,
+        "upToApr": 212.68025860210972
       },
-      "lastUpdated": 1796049033038
+      "lastUpdated": 1796115332979
     },
     "TAO___subnet_staking___bittensor__subnet_27": {
       "group": "bittensor-NATIVE-TAO",
@@ -8783,7 +8810,7 @@
           "netuid": 27,
           "subnetSymbol": "ג"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8794,17 +8821,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5292555022140",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "5272365103434",
+        "totalApy": 0,
+        "upToApr": 54.33710426672755
       },
-      "lastUpdated": 1796049033038
+      "lastUpdated": 1796115332979
     },
     "TAO___subnet_staking___bittensor__subnet_28": {
       "group": "bittensor-NATIVE-TAO",
@@ -8833,7 +8861,7 @@
           "netuid": 28,
           "subnetSymbol": "ד"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8844,17 +8872,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "24429658390655",
-        "totalApy": 0.2852064
+        "unstakingPeriod": 0,
+        "tvl": "24985597232755",
+        "totalApy": 0.2982511,
+        "upToApr": 25.97742454777948
       },
-      "lastUpdated": 1796049033038
+      "lastUpdated": 1796115332980
     },
     "TAO___subnet_staking___bittensor__subnet_29": {
       "group": "bittensor-NATIVE-TAO",
@@ -8883,7 +8912,7 @@
           "netuid": 29,
           "subnetSymbol": "ה"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8894,17 +8923,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "7123725046442",
-        "totalApy": 0.0108092
+        "unstakingPeriod": 0,
+        "tvl": "7105608090421",
+        "totalApy": 0.0112543,
+        "upToApr": 40.421316327681176
       },
-      "lastUpdated": 1796049033039
+      "lastUpdated": 1796115332980
     },
     "TAO___subnet_staking___bittensor__subnet_30": {
       "group": "bittensor-NATIVE-TAO",
@@ -8933,7 +8963,7 @@
           "netuid": 30,
           "subnetSymbol": "ו"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8944,17 +8974,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "8067598837477",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "8001247557182",
+        "totalApy": 0,
+        "upToApr": 38.07250086418196
       },
-      "lastUpdated": 1796049033039
+      "lastUpdated": 1796115332981
     },
     "TAO___subnet_staking___bittensor__subnet_31": {
       "group": "bittensor-NATIVE-TAO",
@@ -8983,7 +9014,7 @@
           "netuid": 31,
           "subnetSymbol": "ז"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -8994,17 +9025,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "2054381408706",
-        "totalApy": 0.1266943
+        "unstakingPeriod": 0,
+        "tvl": "2018537951710",
+        "totalApy": 0.1214676,
+        "upToApr": 60.2452204420037
       },
-      "lastUpdated": 1796049033039
+      "lastUpdated": 1796115332981
     },
     "TAO___subnet_staking___bittensor__subnet_32": {
       "group": "bittensor-NATIVE-TAO",
@@ -9033,7 +9065,7 @@
           "netuid": 32,
           "subnetSymbol": "ח"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9044,17 +9076,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "6363396595554",
-        "totalApy": 0.0167463
+        "unstakingPeriod": 0,
+        "tvl": "6280222732932",
+        "totalApy": 0.0171239,
+        "upToApr": 26.439706972040934
       },
-      "lastUpdated": 1796049033040
+      "lastUpdated": 1796115332982
     },
     "TAO___subnet_staking___bittensor__subnet_33": {
       "group": "bittensor-NATIVE-TAO",
@@ -9083,7 +9116,7 @@
           "netuid": 33,
           "subnetSymbol": "ט"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9094,17 +9127,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "11145292162320",
-        "totalApy": 0.0105359
+        "unstakingPeriod": 0,
+        "tvl": "11087651715379",
+        "totalApy": 0.010729,
+        "upToApr": 121.61537480678555
       },
-      "lastUpdated": 1796049033040
+      "lastUpdated": 1796115332983
     },
     "TAO___subnet_staking___bittensor__subnet_34": {
       "group": "bittensor-NATIVE-TAO",
@@ -9133,7 +9167,7 @@
           "netuid": 34,
           "subnetSymbol": "י"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9144,17 +9178,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "35445896615911",
-        "totalApy": 0.1618126
+        "unstakingPeriod": 0,
+        "tvl": "35238508136739",
+        "totalApy": 0.1599956,
+        "upToApr": 35.92005904404136
       },
-      "lastUpdated": 1796049033041
+      "lastUpdated": 1796115332983
     },
     "TAO___subnet_staking___bittensor__subnet_35": {
       "group": "bittensor-NATIVE-TAO",
@@ -9183,7 +9218,7 @@
           "netuid": 35,
           "subnetSymbol": "ך"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9194,17 +9229,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "257818240034",
-        "totalApy": 0.347502
+        "unstakingPeriod": 0,
+        "tvl": "240843069865",
+        "totalApy": 0.2890254,
+        "upToApr": 296.4588139295122
       },
-      "lastUpdated": 1796049033041
+      "lastUpdated": 1796115332984
     },
     "TAO___subnet_staking___bittensor__subnet_36": {
       "group": "bittensor-NATIVE-TAO",
@@ -9233,7 +9269,7 @@
           "netuid": 36,
           "subnetSymbol": "כ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9244,17 +9280,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "937387832275",
-        "totalApy": 0.4036522
+        "unstakingPeriod": 0,
+        "tvl": "943937040455",
+        "totalApy": 0.3948569,
+        "upToApr": 228.5955623947029
       },
-      "lastUpdated": 1796049033041
+      "lastUpdated": 1796115332984
     },
     "TAO___subnet_staking___bittensor__subnet_37": {
       "group": "bittensor-NATIVE-TAO",
@@ -9283,7 +9320,7 @@
           "netuid": 37,
           "subnetSymbol": "ל"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9294,17 +9331,18 @@
         "maxCandidatePerFarmer": 1,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "6782424827267",
-        "totalApy": 0.0001549
+        "unstakingPeriod": 0,
+        "tvl": "6750775678488",
+        "totalApy": 0.0000125,
+        "upToApr": 40.96435603776361
       },
-      "lastUpdated": 1796049033042
+      "lastUpdated": 1796115332985
     },
     "TAO___subnet_staking___bittensor__subnet_38": {
       "group": "bittensor-NATIVE-TAO",
@@ -9333,7 +9371,7 @@
           "netuid": 38,
           "subnetSymbol": "ם"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9344,17 +9382,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 4.8,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "4433262358367",
-        "totalApy": 0.1020973
+        "unstakingPeriod": 0,
+        "tvl": "4368419180951",
+        "totalApy": 0.0988634,
+        "upToApr": 82.84727290677496
       },
-      "lastUpdated": 1796049033042
+      "lastUpdated": 1796115332986
     },
     "TAO___subnet_staking___bittensor__subnet_39": {
       "group": "bittensor-NATIVE-TAO",
@@ -9383,7 +9422,7 @@
           "netuid": 39,
           "subnetSymbol": "מ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9394,17 +9433,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "19682295482828",
-        "totalApy": 0.1131731
+        "unstakingPeriod": 0,
+        "tvl": "19293779145194",
+        "totalApy": 0.1087904,
+        "upToApr": 39.95282647358406
       },
-      "lastUpdated": 1796049033042
+      "lastUpdated": 1796115332986
     },
     "TAO___subnet_staking___bittensor__subnet_40": {
       "group": "bittensor-NATIVE-TAO",
@@ -9433,7 +9473,7 @@
           "netuid": 40,
           "subnetSymbol": "ן"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9444,17 +9484,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "1114179620123",
-        "totalApy": 0.0030495
+        "unstakingPeriod": 0,
+        "tvl": "1090601836398",
+        "totalApy": 0.0029105,
+        "upToApr": 136.21950602176176
       },
-      "lastUpdated": 1796049033043
+      "lastUpdated": 1796115332987
     },
     "TAO___subnet_staking___bittensor__subnet_41": {
       "group": "bittensor-NATIVE-TAO",
@@ -9483,7 +9524,7 @@
           "netuid": 41,
           "subnetSymbol": "נ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9494,17 +9535,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "16191007851465",
-        "totalApy": 0.1060997
+        "unstakingPeriod": 0,
+        "tvl": "15277964594598",
+        "totalApy": 0.0944959,
+        "upToApr": 32.680060157060595
       },
-      "lastUpdated": 1796049033043
+      "lastUpdated": 1796115332987
     },
     "TAO___subnet_staking___bittensor__subnet_42": {
       "group": "bittensor-NATIVE-TAO",
@@ -9533,7 +9575,7 @@
           "netuid": 42,
           "subnetSymbol": "ס"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9544,17 +9586,18 @@
         "maxCandidatePerFarmer": 1,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "7132625098238",
-        "totalApy": 0.0176901
+        "unstakingPeriod": 0,
+        "tvl": "7151010637269",
+        "totalApy": 0.0190802,
+        "upToApr": 43.73743518894095
       },
-      "lastUpdated": 1796049033043
+      "lastUpdated": 1796115332988
     },
     "TAO___subnet_staking___bittensor__subnet_43": {
       "group": "bittensor-NATIVE-TAO",
@@ -9583,7 +9626,7 @@
           "netuid": 43,
           "subnetSymbol": "ע"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9594,17 +9637,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "12178827729691",
-        "totalApy": 0.0003061
+        "unstakingPeriod": 0,
+        "tvl": "12114108095280",
+        "totalApy": 0.0002622,
+        "upToApr": 41.891093299745314
       },
-      "lastUpdated": 1796049033044
+      "lastUpdated": 1796115332988
     },
     "TAO___subnet_staking___bittensor__subnet_44": {
       "group": "bittensor-NATIVE-TAO",
@@ -9633,7 +9677,7 @@
           "netuid": 44,
           "subnetSymbol": "ף"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9644,17 +9688,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "58549892641415",
-        "totalApy": 0.3511081
+        "unstakingPeriod": 0,
+        "tvl": "58274571434495",
+        "totalApy": 0.3479346,
+        "upToApr": 37.60358755245102
       },
-      "lastUpdated": 1796049033044
+      "lastUpdated": 1796115332989
     },
     "TAO___subnet_staking___bittensor__subnet_45": {
       "group": "bittensor-NATIVE-TAO",
@@ -9683,7 +9728,7 @@
           "netuid": 45,
           "subnetSymbol": "פ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9694,17 +9739,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5268905748003",
-        "totalApy": 0.0000772
+        "unstakingPeriod": 0,
+        "tvl": "5258937198923",
+        "totalApy": 0.0001065,
+        "upToApr": 47.126198020989
       },
-      "lastUpdated": 1796049033044
+      "lastUpdated": 1796115332989
     },
     "TAO___subnet_staking___bittensor__subnet_46": {
       "group": "bittensor-NATIVE-TAO",
@@ -9733,7 +9779,7 @@
           "netuid": 46,
           "subnetSymbol": "ץ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9744,17 +9790,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "6610322923024",
-        "totalApy": 0.0140115
+        "unstakingPeriod": 0,
+        "tvl": "6527179958678",
+        "totalApy": 0.0132363,
+        "upToApr": 49.179656688104075
       },
-      "lastUpdated": 1796049033045
+      "lastUpdated": 1796115332990
     },
     "TAO___subnet_staking___bittensor__subnet_47": {
       "group": "bittensor-NATIVE-TAO",
@@ -9783,7 +9830,7 @@
           "netuid": 47,
           "subnetSymbol": "צ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9794,17 +9841,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "107119680346",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "99669968620",
+        "totalApy": 0,
+        "upToApr": 177.67039681155305
       },
-      "lastUpdated": 1796049033045
+      "lastUpdated": 1796115332990
     },
     "TAO___subnet_staking___bittensor__subnet_48": {
       "group": "bittensor-NATIVE-TAO",
@@ -9833,7 +9881,7 @@
           "netuid": 48,
           "subnetSymbol": "ק"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9844,17 +9892,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "15512641220817",
-        "totalApy": 0.1120432
+        "unstakingPeriod": 0,
+        "tvl": "15236450503229",
+        "totalApy": 0.1081095,
+        "upToApr": 28.691368618265496
       },
-      "lastUpdated": 1796049033045
+      "lastUpdated": 1796115332991
     },
     "TAO___subnet_staking___bittensor__subnet_49": {
       "group": "bittensor-NATIVE-TAO",
@@ -9883,7 +9932,7 @@
           "netuid": 49,
           "subnetSymbol": "ר"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9894,17 +9943,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "3780186759278",
-        "totalApy": 0.1022649
+        "unstakingPeriod": 0,
+        "tvl": "3714809788867",
+        "totalApy": 0.0984796,
+        "upToApr": 52.214042615731024
       },
-      "lastUpdated": 1796049033046
+      "lastUpdated": 1796115332992
     },
     "TAO___subnet_staking___bittensor__subnet_50": {
       "group": "bittensor-NATIVE-TAO",
@@ -9933,7 +9983,7 @@
           "netuid": 50,
           "subnetSymbol": "ש"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9944,17 +9994,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "11684620803318",
-        "totalApy": 0.0714862
+        "unstakingPeriod": 0,
+        "tvl": "11486521015649",
+        "totalApy": 0.0691036,
+        "upToApr": 29.114196189108043
       },
-      "lastUpdated": 1796049033046
+      "lastUpdated": 1796115332992
     },
     "TAO___subnet_staking___bittensor__subnet_51": {
       "group": "bittensor-NATIVE-TAO",
@@ -9983,7 +10034,7 @@
           "netuid": 51,
           "subnetSymbol": "ת"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -9994,17 +10045,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "189747594322333",
-        "totalApy": 1.5617504
+        "unstakingPeriod": 0,
+        "tvl": "188684152950330",
+        "totalApy": 1.5444234,
+        "upToApr": 32.03969628515882
       },
-      "lastUpdated": 1796049033046
+      "lastUpdated": 1796115332993
     },
     "TAO___subnet_staking___bittensor__subnet_52": {
       "group": "bittensor-NATIVE-TAO",
@@ -10033,7 +10085,7 @@
           "netuid": 52,
           "subnetSymbol": "ا"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10044,17 +10096,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "17083014914481",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "16965447605274",
+        "totalApy": 0,
+        "upToApr": 47.835071775574
       },
-      "lastUpdated": 1796049033047
+      "lastUpdated": 1796115332993
     },
     "TAO___subnet_staking___bittensor__subnet_53": {
       "group": "bittensor-NATIVE-TAO",
@@ -10083,7 +10136,7 @@
           "netuid": 53,
           "subnetSymbol": "ب"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10094,17 +10147,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "36224412235098",
-        "totalApy": 0.3718367
+        "unstakingPeriod": 0,
+        "tvl": "36854911122687",
+        "totalApy": 0.3848354,
+        "upToApr": 22.251170660000387
       },
-      "lastUpdated": 1796049033047
+      "lastUpdated": 1796115332994
     },
     "TAO___subnet_staking___bittensor__subnet_54": {
       "group": "bittensor-NATIVE-TAO",
@@ -10133,7 +10187,7 @@
           "netuid": 54,
           "subnetSymbol": "ت"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10144,17 +10198,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "8373186027235",
-        "totalApy": 0.0566593
+        "unstakingPeriod": 0,
+        "tvl": "8476292974425",
+        "totalApy": 0.0580763,
+        "upToApr": 30.199964297135836
       },
-      "lastUpdated": 1796049033048
+      "lastUpdated": 1796115332994
     },
     "TAO___subnet_staking___bittensor__subnet_55": {
       "group": "bittensor-NATIVE-TAO",
@@ -10183,7 +10238,7 @@
           "netuid": 55,
           "subnetSymbol": "ث"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10194,17 +10249,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5197290564661",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "5198287419534",
+        "totalApy": 0.005366,
+        "upToApr": 39.06746637126602
       },
-      "lastUpdated": 1796049033048
+      "lastUpdated": 1796115332995
     },
     "TAO___subnet_staking___bittensor__subnet_56": {
       "group": "bittensor-NATIVE-TAO",
@@ -10233,7 +10289,7 @@
           "netuid": 56,
           "subnetSymbol": "ج"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10244,17 +10300,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "47901849040774",
-        "totalApy": 0.1783262
+        "unstakingPeriod": 0,
+        "tvl": "47761009976637",
+        "totalApy": 0.1773847,
+        "upToApr": 49.07556789586037
       },
-      "lastUpdated": 1796049033048
+      "lastUpdated": 1796115332996
     },
     "TAO___subnet_staking___bittensor__subnet_57": {
       "group": "bittensor-NATIVE-TAO",
@@ -10283,7 +10340,7 @@
           "netuid": 57,
           "subnetSymbol": "ح"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10294,17 +10351,18 @@
         "maxCandidatePerFarmer": 1,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "218096369559",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "219085871047",
+        "totalApy": 0,
+        "upToApr": 0
       },
-      "lastUpdated": 1796049033049
+      "lastUpdated": 1796115332996
     },
     "TAO___subnet_staking___bittensor__subnet_58": {
       "group": "bittensor-NATIVE-TAO",
@@ -10333,7 +10391,7 @@
           "netuid": 58,
           "subnetSymbol": "خ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10344,17 +10402,18 @@
         "maxCandidatePerFarmer": 1,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "1789557944120",
-        "totalApy": 0.3439268
+        "unstakingPeriod": 0,
+        "tvl": "1788613340762",
+        "totalApy": 0.3356892,
+        "upToApr": 72.17832720998334
       },
-      "lastUpdated": 1796049033049
+      "lastUpdated": 1796115332997
     },
     "TAO___subnet_staking___bittensor__subnet_59": {
       "group": "bittensor-NATIVE-TAO",
@@ -10383,7 +10442,7 @@
           "netuid": 59,
           "subnetSymbol": "د"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10394,17 +10453,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "757575610590",
-        "totalApy": 0.1023264
+        "unstakingPeriod": 0,
+        "tvl": "758673475137",
+        "totalApy": 0.1020006,
+        "upToApr": 42.17891438414253
       },
-      "lastUpdated": 1796049033049
+      "lastUpdated": 1796115332997
     },
     "TAO___subnet_staking___bittensor__subnet_60": {
       "group": "bittensor-NATIVE-TAO",
@@ -10433,7 +10493,7 @@
           "netuid": 60,
           "subnetSymbol": "ذ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10444,17 +10504,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5220671676788",
-        "totalApy": 0.0010382
+        "unstakingPeriod": 0,
+        "tvl": "5186824096523",
+        "totalApy": 0.0010863,
+        "upToApr": 33.25474688872556
       },
-      "lastUpdated": 1796049033050
+      "lastUpdated": 1796115332998
     },
     "TAO___subnet_staking___bittensor__subnet_61": {
       "group": "bittensor-NATIVE-TAO",
@@ -10483,7 +10544,7 @@
           "netuid": 61,
           "subnetSymbol": "ر"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10494,17 +10555,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "8817534273914",
-        "totalApy": 0.0542725
+        "unstakingPeriod": 0,
+        "tvl": "9114876376767",
+        "totalApy": 0.0580235,
+        "upToApr": 38.46807700473126
       },
-      "lastUpdated": 1796049033050
+      "lastUpdated": 1796115332998
     },
     "TAO___subnet_staking___bittensor__subnet_62": {
       "group": "bittensor-NATIVE-TAO",
@@ -10533,7 +10595,7 @@
           "netuid": 62,
           "subnetSymbol": "ز"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10544,17 +10606,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "24271010433510",
-        "totalApy": 0.0946318
+        "unstakingPeriod": 0,
+        "tvl": "24169902865202",
+        "totalApy": 0.0938911,
+        "upToApr": 48.291995403780206
       },
-      "lastUpdated": 1796049033050
+      "lastUpdated": 1796115332999
     },
     "TAO___subnet_staking___bittensor__subnet_63": {
       "group": "bittensor-NATIVE-TAO",
@@ -10583,7 +10646,7 @@
           "netuid": 63,
           "subnetSymbol": "س"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10594,17 +10657,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "10037831195261",
-        "totalApy": 0.044468
+        "unstakingPeriod": 0,
+        "tvl": "9976819717225",
+        "totalApy": 0.0439513,
+        "upToApr": 38.48972878028383
       },
-      "lastUpdated": 1796049033051
+      "lastUpdated": 1796115333000
     },
     "TAO___subnet_staking___bittensor__subnet_64": {
       "group": "bittensor-NATIVE-TAO",
@@ -10633,7 +10697,7 @@
           "netuid": 64,
           "subnetSymbol": "ش"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10644,17 +10708,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "190683663230106",
-        "totalApy": 0.7696885
+        "unstakingPeriod": 0,
+        "tvl": "189581797613617",
+        "totalApy": 0.7612641,
+        "upToApr": 34.591169634953516
       },
-      "lastUpdated": 1796049033051
+      "lastUpdated": 1796115333000
     },
     "TAO___subnet_staking___bittensor__subnet_65": {
       "group": "bittensor-NATIVE-TAO",
@@ -10683,7 +10748,7 @@
           "netuid": 65,
           "subnetSymbol": "ص"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10694,17 +10759,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5575378189651",
-        "totalApy": 0.000211
+        "unstakingPeriod": 0,
+        "tvl": "5484529395080",
+        "totalApy": 0.0002005,
+        "upToApr": 38.164483113453294
       },
-      "lastUpdated": 1796049033051
+      "lastUpdated": 1796115333001
     },
     "TAO___subnet_staking___bittensor__subnet_66": {
       "group": "bittensor-NATIVE-TAO",
@@ -10733,7 +10799,7 @@
           "netuid": 66,
           "subnetSymbol": "ض"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10744,17 +10810,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5339090950865",
-        "totalApy": 0.008056
+        "unstakingPeriod": 0,
+        "tvl": "5241863506907",
+        "totalApy": 0.0077464,
+        "upToApr": 39.349524244962666
       },
-      "lastUpdated": 1796049033052
+      "lastUpdated": 1796115333001
     },
     "TAO___subnet_staking___bittensor__subnet_67": {
       "group": "bittensor-NATIVE-TAO",
@@ -10783,7 +10850,7 @@
           "netuid": 67,
           "subnetSymbol": "ط"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10794,17 +10861,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "2209685770317",
-        "totalApy": 0.0178041
+        "unstakingPeriod": 0,
+        "tvl": "2165489935164",
+        "totalApy": 0.0170227,
+        "upToApr": 97.27654550730156
       },
-      "lastUpdated": 1796049033052
+      "lastUpdated": 1796115333002
     },
     "TAO___subnet_staking___bittensor__subnet_68": {
       "group": "bittensor-NATIVE-TAO",
@@ -10833,7 +10901,7 @@
           "netuid": 68,
           "subnetSymbol": "ظ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10844,17 +10912,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "37930191677309",
-        "totalApy": 0.2020885
+        "unstakingPeriod": 0,
+        "tvl": "37782920560534",
+        "totalApy": 0.2006009,
+        "upToApr": 36.23843318134761
       },
-      "lastUpdated": 1796049033052
+      "lastUpdated": 1796115333002
     },
     "TAO___subnet_staking___bittensor__subnet_69": {
       "group": "bittensor-NATIVE-TAO",
@@ -10883,7 +10952,7 @@
           "netuid": 69,
           "subnetSymbol": "ع"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10894,17 +10963,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "3184071141513",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "3150954035777",
+        "totalApy": 0,
+        "upToApr": 73.81216268993543
       },
-      "lastUpdated": 1796049033053
+      "lastUpdated": 1796115333003
     },
     "TAO___subnet_staking___bittensor__subnet_70": {
       "group": "bittensor-NATIVE-TAO",
@@ -10933,7 +11003,7 @@
           "netuid": 70,
           "subnetSymbol": "غ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10944,17 +11014,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "242860171752",
-        "totalApy": 0.0001829
+        "unstakingPeriod": 0,
+        "tvl": "236738325326",
+        "totalApy": 0,
+        "upToApr": 180.3494708279043
       },
-      "lastUpdated": 1796049033053
+      "lastUpdated": 1796115333003
     },
     "TAO___subnet_staking___bittensor__subnet_71": {
       "group": "bittensor-NATIVE-TAO",
@@ -10983,7 +11054,7 @@
           "netuid": 71,
           "subnetSymbol": "ㄴ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -10994,17 +11065,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "3790198935039",
-        "totalApy": 0.000011
+        "unstakingPeriod": 0,
+        "tvl": "3743028473628",
+        "totalApy": 0.0000013,
+        "upToApr": 28.193089736823634
       },
-      "lastUpdated": 1796049033054
+      "lastUpdated": 1796115333004
     },
     "TAO___subnet_staking___bittensor__subnet_72": {
       "group": "bittensor-NATIVE-TAO",
@@ -11033,7 +11105,7 @@
           "netuid": 72,
           "subnetSymbol": "ق"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11044,17 +11116,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5276699607663",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "5250598321904",
+        "totalApy": 0,
+        "upToApr": 13.40808423555706
       },
-      "lastUpdated": 1796049033054
+      "lastUpdated": 1796115333005
     },
     "TAO___subnet_staking___bittensor__subnet_74": {
       "group": "bittensor-NATIVE-TAO",
@@ -11083,7 +11156,7 @@
           "netuid": 74,
           "subnetSymbol": "ل"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11094,17 +11167,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "6004255685142",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "6034072415028",
+        "totalApy": 0,
+        "upToApr": 37.98970758139348
       },
-      "lastUpdated": 1796049033055
+      "lastUpdated": 1796115333006
     },
     "TAO___subnet_staking___bittensor__subnet_75": {
       "group": "bittensor-NATIVE-TAO",
@@ -11133,7 +11207,7 @@
           "netuid": 75,
           "subnetSymbol": "م"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11144,17 +11218,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "34557303621013",
-        "totalApy": 0.2419909
+        "unstakingPeriod": 0,
+        "tvl": "34605276353359",
+        "totalApy": 0.2427023,
+        "upToApr": 31.07502100358659
       },
-      "lastUpdated": 1796049033055
+      "lastUpdated": 1796115333006
     },
     "TAO___subnet_staking___bittensor__subnet_76": {
       "group": "bittensor-NATIVE-TAO",
@@ -11183,7 +11258,7 @@
           "netuid": 76,
           "subnetSymbol": "ن"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11194,17 +11269,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "343338392200",
-        "totalApy": 2e-7
+        "unstakingPeriod": 0,
+        "tvl": "335531211152",
+        "totalApy": 2e-7,
+        "upToApr": 140.21173447743587
       },
-      "lastUpdated": 1796049033055
+      "lastUpdated": 1796115333007
     },
     "TAO___subnet_staking___bittensor__subnet_77": {
       "group": "bittensor-NATIVE-TAO",
@@ -11233,7 +11309,7 @@
           "netuid": 77,
           "subnetSymbol": "ه"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11244,17 +11320,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "10960803218756",
-        "totalApy": 0.0603506
+        "unstakingPeriod": 0,
+        "tvl": "10907759833270",
+        "totalApy": 0.059787,
+        "upToApr": 32.879476787496046
       },
-      "lastUpdated": 1796049033056
+      "lastUpdated": 1796115333007
     },
     "TAO___subnet_staking___bittensor__subnet_78": {
       "group": "bittensor-NATIVE-TAO",
@@ -11283,7 +11360,7 @@
           "netuid": 78,
           "subnetSymbol": "و"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11294,17 +11371,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "87258530378",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "158648029386",
+        "totalApy": 0,
+        "upToApr": 303.97061645156646
       },
-      "lastUpdated": 1796049033056
+      "lastUpdated": 1796115333008
     },
     "TAO___subnet_staking___bittensor__subnet_73": {
       "group": "bittensor-NATIVE-TAO",
@@ -11333,7 +11411,7 @@
           "netuid": 73,
           "subnetSymbol": "ك"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11344,17 +11422,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5396264270038",
-        "totalApy": 0.0087122
+        "unstakingPeriod": 0,
+        "tvl": "5366697680277",
+        "totalApy": 0.0089446,
+        "upToApr": 0.5599404400504427
       },
-      "lastUpdated": 1796049033054
+      "lastUpdated": 1796115333005
     },
     "TAO___subnet_staking___bittensor__subnet_79": {
       "group": "bittensor-NATIVE-TAO",
@@ -11383,7 +11462,7 @@
           "netuid": 79,
           "subnetSymbol": "ي"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11394,17 +11473,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "6759749974911",
-        "totalApy": 0.0366229
+        "unstakingPeriod": 0,
+        "tvl": "6720000925863",
+        "totalApy": 0.0372485,
+        "upToApr": 35.50658903815
       },
-      "lastUpdated": 1796049033056
+      "lastUpdated": 1796115333008
     },
     "TAO___subnet_staking___bittensor__subnet_80": {
       "group": "bittensor-NATIVE-TAO",
@@ -11433,7 +11513,7 @@
           "netuid": 80,
           "subnetSymbol": "ى"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11444,17 +11524,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5719341418201",
-        "totalApy": 0.3490609
+        "unstakingPeriod": 0,
+        "tvl": "5680399344015",
+        "totalApy": 0.3419711,
+        "upToApr": 48.8012383119917
       },
-      "lastUpdated": 1796049033057
+      "lastUpdated": 1796115333009
     },
     "TAO___subnet_staking___bittensor__subnet_81": {
       "group": "bittensor-NATIVE-TAO",
@@ -11483,7 +11564,7 @@
           "netuid": 81,
           "subnetSymbol": "ᚠ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11494,17 +11575,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "15571880392578",
-        "totalApy": 0.0000194
+        "unstakingPeriod": 0,
+        "tvl": "15354056114295",
+        "totalApy": 0.0007909,
+        "upToApr": 67.4066906902644
       },
-      "lastUpdated": 1796049033057
+      "lastUpdated": 1796115333009
     },
     "TAO___subnet_staking___bittensor__subnet_82": {
       "group": "bittensor-NATIVE-TAO",
@@ -11533,7 +11615,7 @@
           "netuid": 82,
           "subnetSymbol": "ᚢ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11544,17 +11626,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "1598587860324",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "1559478942395",
+        "totalApy": 0,
+        "upToApr": 97.23168578814843
       },
-      "lastUpdated": 1796049033058
+      "lastUpdated": 1796115333010
     },
     "TAO___subnet_staking___bittensor__subnet_83": {
       "group": "bittensor-NATIVE-TAO",
@@ -11583,7 +11666,7 @@
           "netuid": 83,
           "subnetSymbol": "ᚦ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11594,17 +11677,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "7547497580572",
-        "totalApy": 0.1129076
+        "unstakingPeriod": 0,
+        "tvl": "7482473008840",
+        "totalApy": 0.1108441,
+        "upToApr": 43.629041069024176
       },
-      "lastUpdated": 1796049033058
+      "lastUpdated": 1796115333011
     },
     "TAO___subnet_staking___bittensor__subnet_84": {
       "group": "bittensor-NATIVE-TAO",
@@ -11633,7 +11717,7 @@
           "netuid": 84,
           "subnetSymbol": "ᚨ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11644,17 +11728,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "143712848714",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "167424580775",
+        "totalApy": 0,
+        "upToApr": 266.5890158372716
       },
-      "lastUpdated": 1796049033058
+      "lastUpdated": 1796115333011
     },
     "TAO___subnet_staking___bittensor__subnet_85": {
       "group": "bittensor-NATIVE-TAO",
@@ -11683,7 +11768,7 @@
           "netuid": 85,
           "subnetSymbol": "ᚱ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11694,17 +11779,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "10475058047960",
-        "totalApy": 0.0494775
+        "unstakingPeriod": 0,
+        "tvl": "10132492215591",
+        "totalApy": 0.0463105,
+        "upToApr": 47.546968525638036
       },
-      "lastUpdated": 1796049033059
+      "lastUpdated": 1796115333012
     },
     "TAO___subnet_staking___bittensor__subnet_86": {
       "group": "bittensor-NATIVE-TAO",
@@ -11733,7 +11819,7 @@
           "netuid": 86,
           "subnetSymbol": "ᚳ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11744,17 +11830,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "210536011294",
-        "totalApy": 0.0002514
+        "unstakingPeriod": 0,
+        "tvl": "208810390004",
+        "totalApy": 0.0002525,
+        "upToApr": 205.8184234148039
       },
-      "lastUpdated": 1796049033059
+      "lastUpdated": 1796115333012
     },
     "TAO___subnet_staking___bittensor__subnet_87": {
       "group": "bittensor-NATIVE-TAO",
@@ -11783,7 +11870,7 @@
           "netuid": 87,
           "subnetSymbol": "Ы"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11794,17 +11881,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "1244698529515",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "1251426217093",
+        "totalApy": 0,
+        "upToApr": 84.93492399054321
       },
-      "lastUpdated": 1796049033059
+      "lastUpdated": 1796115333013
     },
     "TAO___subnet_staking___bittensor__subnet_88": {
       "group": "bittensor-NATIVE-TAO",
@@ -11833,7 +11921,7 @@
           "netuid": 88,
           "subnetSymbol": "ᛉ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11844,17 +11932,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5235462965167",
-        "totalApy": 0.0133617
+        "unstakingPeriod": 0,
+        "tvl": "5348411342259",
+        "totalApy": 0.014808,
+        "upToApr": 30.14340133957718
       },
-      "lastUpdated": 1796049033060
+      "lastUpdated": 1796115333013
     },
     "TAO___subnet_staking___bittensor__subnet_89": {
       "group": "bittensor-NATIVE-TAO",
@@ -11883,7 +11972,7 @@
           "netuid": 89,
           "subnetSymbol": "ᛒ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11894,17 +11983,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5827399830730",
-        "totalApy": 0.0294032
+        "unstakingPeriod": 0,
+        "tvl": "5822348269048",
+        "totalApy": 0.0305019,
+        "upToApr": 39.66872280676278
       },
-      "lastUpdated": 1796049033060
+      "lastUpdated": 1796115333014
     },
     "TAO___subnet_staking___bittensor__subnet_90": {
       "group": "bittensor-NATIVE-TAO",
@@ -11933,7 +12023,7 @@
           "netuid": 90,
           "subnetSymbol": "テ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11944,17 +12034,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5797905243783",
-        "totalApy": 0.4224944
+        "unstakingPeriod": 0,
+        "tvl": "5555513193522",
+        "totalApy": 0.5490091,
+        "upToApr": 83.48023077213392
       },
-      "lastUpdated": 1796049033060
+      "lastUpdated": 1796115333014
     },
     "TAO___subnet_staking___bittensor__subnet_91": {
       "group": "bittensor-NATIVE-TAO",
@@ -11983,7 +12074,7 @@
           "netuid": 91,
           "subnetSymbol": "ᚁ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -11994,17 +12085,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "2642419474770",
-        "totalApy": 2e-7
+        "unstakingPeriod": 0,
+        "tvl": "2562234271814",
+        "totalApy": 0,
+        "upToApr": 84.48897534041535
       },
-      "lastUpdated": 1796049033061
+      "lastUpdated": 1796115333015
     },
     "TAO___subnet_staking___bittensor__subnet_92": {
       "group": "bittensor-NATIVE-TAO",
@@ -12033,7 +12125,7 @@
           "netuid": 92,
           "subnetSymbol": "र"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12044,17 +12136,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "4410263477276",
-        "totalApy": 1.1404616
+        "unstakingPeriod": 0,
+        "tvl": "4438726198892",
+        "totalApy": 1.1182573,
+        "upToApr": 115.88099104453609
       },
-      "lastUpdated": 1796049033061
+      "lastUpdated": 1796115333015
     },
     "TAO___subnet_staking___bittensor__subnet_93": {
       "group": "bittensor-NATIVE-TAO",
@@ -12083,7 +12176,7 @@
           "netuid": 93,
           "subnetSymbol": "ᚃ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12094,17 +12187,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "21737891075522",
-        "totalApy": 0.2110171
+        "unstakingPeriod": 0,
+        "tvl": "21699622149858",
+        "totalApy": 0.2102269,
+        "upToApr": 34.28797856136916
       },
-      "lastUpdated": 1796049033062
+      "lastUpdated": 1796115333016
     },
     "TAO___subnet_staking___bittensor__subnet_94": {
       "group": "bittensor-NATIVE-TAO",
@@ -12133,7 +12227,7 @@
           "netuid": 94,
           "subnetSymbol": "ᚄ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12144,17 +12238,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "2111415912106",
-        "totalApy": 0.0000137
+        "unstakingPeriod": 0,
+        "tvl": "2065890300471",
+        "totalApy": 0.0000133,
+        "upToApr": 63.172335444207896
       },
-      "lastUpdated": 1796049033062
+      "lastUpdated": 1796115333017
     },
     "TAO___subnet_staking___bittensor__subnet_95": {
       "group": "bittensor-NATIVE-TAO",
@@ -12183,7 +12278,7 @@
           "netuid": 95,
           "subnetSymbol": "ᚅ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12194,17 +12289,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "19131557699585",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "18769886118123",
+        "totalApy": 0,
+        "upToApr": 69.63949450067504
       },
-      "lastUpdated": 1796049033062
+      "lastUpdated": 1796115333017
     },
     "TAO___subnet_staking___bittensor__subnet_96": {
       "group": "bittensor-NATIVE-TAO",
@@ -12233,7 +12329,7 @@
           "netuid": 96,
           "subnetSymbol": "᚛"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12244,17 +12340,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "1912986322666",
-        "totalApy": 0.0000848
+        "unstakingPeriod": 0,
+        "tvl": "1891349074989",
+        "totalApy": 0.0000822,
+        "upToApr": 122.50511080139832
       },
-      "lastUpdated": 1796049033063
+      "lastUpdated": 1796115333018
     },
     "TAO___subnet_staking___bittensor__subnet_97": {
       "group": "bittensor-NATIVE-TAO",
@@ -12283,7 +12380,7 @@
           "netuid": 97,
           "subnetSymbol": "ა"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12294,17 +12391,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "10154993742444",
-        "totalApy": 0.175678
+        "unstakingPeriod": 0,
+        "tvl": "9920207274187",
+        "totalApy": 0.1626473,
+        "upToApr": 86.97923701135039
       },
-      "lastUpdated": 1796049033063
+      "lastUpdated": 1796115333018
     },
     "TAO___subnet_staking___bittensor__subnet_98": {
       "group": "bittensor-NATIVE-TAO",
@@ -12333,7 +12431,7 @@
           "netuid": 98,
           "subnetSymbol": "ბ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12344,17 +12442,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "3784036549354",
-        "totalApy": 0.0031365
+        "unstakingPeriod": 0,
+        "tvl": "3767422604341",
+        "totalApy": 0.0032412,
+        "upToApr": 0.951859694990017
       },
-      "lastUpdated": 1796049033063
+      "lastUpdated": 1796115333019
     },
     "TAO___subnet_staking___bittensor__subnet_99": {
       "group": "bittensor-NATIVE-TAO",
@@ -12383,7 +12482,7 @@
           "netuid": 99,
           "subnetSymbol": "გ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12394,17 +12493,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "886912868935",
-        "totalApy": 0.2146651
+        "unstakingPeriod": 0,
+        "tvl": "916105974925",
+        "totalApy": 0.1960511,
+        "upToApr": 185.77252358530546
       },
-      "lastUpdated": 1796049033064
+      "lastUpdated": 1796115333019
     },
     "TAO___subnet_staking___bittensor__subnet_100": {
       "group": "bittensor-NATIVE-TAO",
@@ -12433,7 +12533,7 @@
           "netuid": 100,
           "subnetSymbol": "დ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12444,17 +12544,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "1992330671260",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "1967403348119",
+        "totalApy": 0,
+        "upToApr": 60.24558034081762
       },
-      "lastUpdated": 1796049033064
+      "lastUpdated": 1796115333020
     },
     "TAO___subnet_staking___bittensor__subnet_101": {
       "group": "bittensor-NATIVE-TAO",
@@ -12483,7 +12584,7 @@
           "netuid": 101,
           "subnetSymbol": "ე"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12494,17 +12595,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "3306240242128",
-        "totalApy": 0.0444579
+        "unstakingPeriod": 0,
+        "tvl": "3269660501349",
+        "totalApy": 0.0442806,
+        "upToApr": 55.689849201718886
       },
-      "lastUpdated": 1796049033065
+      "lastUpdated": 1796115333021
     },
     "TAO___subnet_staking___bittensor__subnet_102": {
       "group": "bittensor-NATIVE-TAO",
@@ -12533,7 +12635,7 @@
           "netuid": 102,
           "subnetSymbol": "ვ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12544,17 +12646,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "2771871629479",
-        "totalApy": 0.0277019
+        "unstakingPeriod": 0,
+        "tvl": "2730802186853",
+        "totalApy": 0.0272456,
+        "upToApr": 81.1143850706956
       },
-      "lastUpdated": 1796049033065
+      "lastUpdated": 1796115333021
     },
     "TAO___subnet_staking___bittensor__subnet_103": {
       "group": "bittensor-NATIVE-TAO",
@@ -12583,7 +12686,7 @@
           "netuid": 103,
           "subnetSymbol": "Ա"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12594,17 +12697,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "323381097298",
-        "totalApy": 0.003161
+        "unstakingPeriod": 0,
+        "tvl": "320273870819",
+        "totalApy": 0.0033304,
+        "upToApr": 20.499580139980402
       },
-      "lastUpdated": 1796049033065
+      "lastUpdated": 1796115333022
     },
     "TAO___subnet_staking___bittensor__subnet_104": {
       "group": "bittensor-NATIVE-TAO",
@@ -12633,7 +12737,7 @@
           "netuid": 104,
           "subnetSymbol": "Բ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12644,17 +12748,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "6114709000473",
-        "totalApy": 0.072082
+        "unstakingPeriod": 0,
+        "tvl": "6335586908076",
+        "totalApy": 0.0773324,
+        "upToApr": 43.173405637136106
       },
-      "lastUpdated": 1796049033066
+      "lastUpdated": 1796115333022
     },
     "TAO___subnet_staking___bittensor__subnet_105": {
       "group": "bittensor-NATIVE-TAO",
@@ -12683,7 +12788,7 @@
           "netuid": 105,
           "subnetSymbol": "Գ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12694,17 +12799,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "4006419432112",
-        "totalApy": 0.0614281
+        "unstakingPeriod": 0,
+        "tvl": "4145196398174",
+        "totalApy": 0.0756548,
+        "upToApr": 51.010257841996456
       },
-      "lastUpdated": 1796049033066
+      "lastUpdated": 1796115333023
     },
     "TAO___subnet_staking___bittensor__subnet_106": {
       "group": "bittensor-NATIVE-TAO",
@@ -12733,7 +12839,7 @@
           "netuid": 106,
           "subnetSymbol": "Դ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12744,17 +12850,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5000238482095",
-        "totalApy": 0.0052103
+        "unstakingPeriod": 0,
+        "tvl": "4981100051475",
+        "totalApy": 0.0054175,
+        "upToApr": 42.70644003655835
       },
-      "lastUpdated": 1796049033067
+      "lastUpdated": 1796115333024
     },
     "TAO___subnet_staking___bittensor__subnet_107": {
       "group": "bittensor-NATIVE-TAO",
@@ -12783,7 +12890,7 @@
           "netuid": 107,
           "subnetSymbol": "ミ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12794,17 +12901,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "17700182958244",
-        "totalApy": 0.5422809
+        "unstakingPeriod": 0,
+        "tvl": "17774583819094",
+        "totalApy": 0.5448166,
+        "upToApr": 82.72700951238104
       },
-      "lastUpdated": 1796049033067
+      "lastUpdated": 1796115333024
     },
     "TAO___subnet_staking___bittensor__subnet_108": {
       "group": "bittensor-NATIVE-TAO",
@@ -12833,7 +12941,7 @@
           "netuid": 108,
           "subnetSymbol": "モ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12844,17 +12952,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "374828954640",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "369706429441",
+        "totalApy": 0,
+        "upToApr": 263.70789899641716
       },
-      "lastUpdated": 1796049033067
+      "lastUpdated": 1796115333025
     },
     "TAO___subnet_staking___bittensor__subnet_109": {
       "group": "bittensor-NATIVE-TAO",
@@ -12883,7 +12992,7 @@
           "netuid": 109,
           "subnetSymbol": "՞"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12894,17 +13003,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "134664259769",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "134698946942",
+        "totalApy": 0,
+        "upToApr": 0
       },
-      "lastUpdated": 1796049033068
+      "lastUpdated": 1796115333025
     },
     "TAO___subnet_staking___bittensor__subnet_110": {
       "group": "bittensor-NATIVE-TAO",
@@ -12933,7 +13043,7 @@
           "netuid": 110,
           "subnetSymbol": "Ѐ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12944,17 +13054,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "11457464169159",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "11883158760057",
+        "totalApy": 0,
+        "upToApr": 38.09097229605333
       },
-      "lastUpdated": 1796049033068
+      "lastUpdated": 1796115333026
     },
     "TAO___subnet_staking___bittensor__subnet_111": {
       "group": "bittensor-NATIVE-TAO",
@@ -12983,7 +13094,7 @@
           "netuid": 111,
           "subnetSymbol": "Ё"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -12994,17 +13105,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5128002438723",
-        "totalApy": 0.0145079
+        "unstakingPeriod": 0,
+        "tvl": "5017968382702",
+        "totalApy": 0.0136462,
+        "upToApr": 33.85599929131868
       },
-      "lastUpdated": 1796049033068
+      "lastUpdated": 1796115333026
     },
     "TAO___subnet_staking___bittensor__subnet_112": {
       "group": "bittensor-NATIVE-TAO",
@@ -13033,7 +13145,7 @@
           "netuid": 112,
           "subnetSymbol": "Ђ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13044,17 +13156,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "7594335599239",
-        "totalApy": 0.1869537
+        "unstakingPeriod": 0,
+        "tvl": "7550982973481",
+        "totalApy": 0.1844028,
+        "upToApr": 43.74558266896742
       },
-      "lastUpdated": 1796049033069
+      "lastUpdated": 1796115333027
     },
     "TAO___subnet_staking___bittensor__subnet_113": {
       "group": "bittensor-NATIVE-TAO",
@@ -13083,7 +13196,7 @@
           "netuid": 113,
           "subnetSymbol": "Ѓ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13094,17 +13207,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "219540663568",
-        "totalApy": 0.4563529
+        "unstakingPeriod": 0,
+        "tvl": "259524445685",
+        "totalApy": 0.4572114,
+        "upToApr": 196.46516514717453
       },
-      "lastUpdated": 1796049033069
+      "lastUpdated": 1796115333027
     },
     "TAO___subnet_staking___bittensor__subnet_114": {
       "group": "bittensor-NATIVE-TAO",
@@ -13133,7 +13247,7 @@
           "netuid": 114,
           "subnetSymbol": "Є"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13144,17 +13258,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "9949824014762",
-        "totalApy": 0.424951
+        "unstakingPeriod": 0,
+        "tvl": "10033324177204",
+        "totalApy": 0.4299819,
+        "upToApr": 36.396018959219546
       },
-      "lastUpdated": 1796049033070
+      "lastUpdated": 1796115333028
     },
     "TAO___subnet_staking___bittensor__subnet_115": {
       "group": "bittensor-NATIVE-TAO",
@@ -13183,7 +13298,7 @@
           "netuid": 115,
           "subnetSymbol": "Ѕ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13194,17 +13309,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "2977825277953",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "2976170171615",
+        "totalApy": 0,
+        "upToApr": 2.0354848110906527
       },
-      "lastUpdated": 1796049033070
+      "lastUpdated": 1796115333028
     },
     "TAO___subnet_staking___bittensor__subnet_116": {
       "group": "bittensor-NATIVE-TAO",
@@ -13233,7 +13349,7 @@
           "netuid": 116,
           "subnetSymbol": "ъ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13244,17 +13360,18 @@
         "maxCandidatePerFarmer": 1,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "1477642091264",
-        "totalApy": 0.7369186
+        "unstakingPeriod": 0,
+        "tvl": "1416998831159",
+        "totalApy": 0.7066318,
+        "upToApr": 128.0767914010905
       },
-      "lastUpdated": 1796049033070
+      "lastUpdated": 1796115333029
     },
     "TAO___subnet_staking___bittensor__subnet_117": {
       "group": "bittensor-NATIVE-TAO",
@@ -13283,7 +13400,7 @@
           "netuid": 117,
           "subnetSymbol": "Ⲁ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13294,17 +13411,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "4537723922964",
-        "totalApy": 0.1316712
+        "unstakingPeriod": 0,
+        "tvl": "4533189897124",
+        "totalApy": 0.1310025,
+        "upToApr": 54.93475683396619
       },
-      "lastUpdated": 1796049033071
+      "lastUpdated": 1796115333030
     },
     "TAO___subnet_staking___bittensor__subnet_118": {
       "group": "bittensor-NATIVE-TAO",
@@ -13333,7 +13451,7 @@
           "netuid": 118,
           "subnetSymbol": "ⲁ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13344,17 +13462,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "3597607534278",
-        "totalApy": 0.0154645
+        "unstakingPeriod": 0,
+        "tvl": "3553532808254",
+        "totalApy": 0.0159805,
+        "upToApr": 73.47705393059373
       },
-      "lastUpdated": 1796049033071
+      "lastUpdated": 1796115333030
     },
     "TAO___subnet_staking___bittensor__subnet_119": {
       "group": "bittensor-NATIVE-TAO",
@@ -13383,7 +13502,7 @@
           "netuid": 119,
           "subnetSymbol": "Ⲃ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13394,17 +13513,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "2730314963712",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "2723836993988",
+        "totalApy": 0,
+        "upToApr": 0.4408586105983364
       },
-      "lastUpdated": 1796049033071
+      "lastUpdated": 1796115333031
     },
     "TAO___subnet_staking___bittensor__subnet_120": {
       "group": "bittensor-NATIVE-TAO",
@@ -13433,7 +13553,7 @@
           "netuid": 120,
           "subnetSymbol": "ⴷ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13444,17 +13564,18 @@
         "maxCandidatePerFarmer": 1,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "73582260402642",
-        "totalApy": 0.6705689
+        "unstakingPeriod": 0,
+        "tvl": "72974274768764",
+        "totalApy": 0.6593439,
+        "upToApr": 35.34907028032934
       },
-      "lastUpdated": 1796049033072
+      "lastUpdated": 1796115333031
     },
     "TAO___subnet_staking___bittensor__subnet_121": {
       "group": "bittensor-NATIVE-TAO",
@@ -13483,7 +13604,7 @@
           "netuid": 121,
           "subnetSymbol": "Ⲅ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13494,17 +13615,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "5254346242115",
-        "totalApy": 0.0043157
+        "unstakingPeriod": 0,
+        "tvl": "5238392420234",
+        "totalApy": 0,
+        "upToApr": 52.55637842972193
       },
-      "lastUpdated": 1796049033072
+      "lastUpdated": 1796115333032
     },
     "TAO___subnet_staking___bittensor__subnet_122": {
       "group": "bittensor-NATIVE-TAO",
@@ -13533,7 +13655,7 @@
           "netuid": 122,
           "subnetSymbol": "ⲅ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13544,17 +13666,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "1062496774567",
-        "totalApy": 0.0133643
+        "unstakingPeriod": 0,
+        "tvl": "1049346759630",
+        "totalApy": 0.0131135,
+        "upToApr": 9.300911123322585
       },
-      "lastUpdated": 1796049033073
+      "lastUpdated": 1796115333032
     },
     "TAO___subnet_staking___bittensor__subnet_123": {
       "group": "bittensor-NATIVE-TAO",
@@ -13583,7 +13706,7 @@
           "netuid": 123,
           "subnetSymbol": "𑀀"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13594,17 +13717,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "4705878562225",
-        "totalApy": 0.0002191
+        "unstakingPeriod": 0,
+        "tvl": "4658096277805",
+        "totalApy": 0.0002148,
+        "upToApr": 66.64772855277718
       },
-      "lastUpdated": 1796049033073
+      "lastUpdated": 1796115333033
     },
     "TAO___subnet_staking___bittensor__subnet_124": {
       "group": "bittensor-NATIVE-TAO",
@@ -13633,7 +13757,7 @@
           "netuid": 124,
           "subnetSymbol": "𑀁"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13644,17 +13768,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "11221921428192",
-        "totalApy": 0.1158088
+        "unstakingPeriod": 0,
+        "tvl": "11143199065553",
+        "totalApy": 0.11415,
+        "upToApr": 45.58795045609119
       },
-      "lastUpdated": 1796049033073
+      "lastUpdated": 1796115333033
     },
     "TAO___subnet_staking___bittensor__subnet_125": {
       "group": "bittensor-NATIVE-TAO",
@@ -13683,7 +13808,7 @@
           "netuid": 125,
           "subnetSymbol": "𑀂"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13694,17 +13819,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "4324521104638",
-        "totalApy": 6e-7
+        "unstakingPeriod": 0,
+        "tvl": "4319669225600",
+        "totalApy": 5e-7,
+        "upToApr": 96.7061074107981
       },
-      "lastUpdated": 1796049033074
+      "lastUpdated": 1796115333034
     },
     "TAO___subnet_staking___bittensor__subnet_126": {
       "group": "bittensor-NATIVE-TAO",
@@ -13733,7 +13859,7 @@
           "netuid": 126,
           "subnetSymbol": "𑀃"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13744,17 +13870,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "2132820520662",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "2120245146051",
+        "totalApy": 0,
+        "upToApr": 84.62527594096247
       },
-      "lastUpdated": 1796049033074
+      "lastUpdated": 1796115333034
     },
     "TAO___subnet_staking___bittensor__subnet_127": {
       "group": "bittensor-NATIVE-TAO",
@@ -13783,7 +13910,7 @@
           "netuid": 127,
           "subnetSymbol": "𑀅"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13794,17 +13921,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "3049976330017",
-        "totalApy": 0.0000078
+        "unstakingPeriod": 0,
+        "tvl": "3040986476318",
+        "totalApy": 0.0000154,
+        "upToApr": 45.05848209494714
       },
-      "lastUpdated": 1796049033074
+      "lastUpdated": 1796115333035
     },
     "TAO___subnet_staking___bittensor__subnet_128": {
       "group": "bittensor-NATIVE-TAO",
@@ -13833,7 +13961,7 @@
           "netuid": 128,
           "subnetSymbol": "න"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -13844,17 +13972,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "4130719894805",
-        "totalApy": 0.0367419
+        "unstakingPeriod": 0,
+        "tvl": "4141233320325",
+        "totalApy": 0.0395178,
+        "upToApr": 33.635696874322946
       },
-      "lastUpdated": 1796049033075
+      "lastUpdated": 1796115333036
     },
     "TVARA___nomination_pool___vara_testnet": {
       "group": "vara_testnet-NATIVE-TVARA",
@@ -13980,7 +14109,7 @@
         "assetEarning": [
           {
             "slug": "westend_assethub-NATIVE-WND",
-            "apy": 1.6806826358038418
+            "apy": 1.6806826358039955
           }
         ],
         "maxCandidatePerFarmer": 1,
@@ -13994,11 +14123,11 @@
         "era": 11351,
         "eraTime": 24,
         "tvl": "2803547339590011872",
-        "totalApy": 1.6806826358038418,
+        "totalApy": 1.6806826358039955,
         "unstakingPeriod": 48,
         "inflation": 2.5139650000000002
       },
-      "lastUpdated": 1796114781588
+      "lastUpdated": 1796115304194
     },
     "WND___native_staking___westend_assethub": {
       "group": "WND-Westend",
@@ -14028,7 +14157,7 @@
         "assetEarning": [
           {
             "slug": "westend_assethub-NATIVE-WND",
-            "apy": 40.31991372918576
+            "apy": 40.31991372916647
           }
         ],
         "maxCandidatePerFarmer": 16,
@@ -14042,11 +14171,11 @@
         "era": 11351,
         "eraTime": 24,
         "tvl": "2803547339590011872",
-        "totalApy": 40.31991372918576,
+        "totalApy": 40.31991372916647,
         "unstakingPeriod": 48,
         "inflation": 2.5139650000000002
       },
-      "lastUpdated": 1796114781584
+      "lastUpdated": 1796115304368
     },
     "VT___native_staking___energy_web_x_testnet": {
       "group": "energy_web_x_testnet-NATIVE-VT",
@@ -14086,14 +14215,14 @@
           "fastUnstake": "0"
         },
         "farmerCount": 0,
-        "era": 3540,
+        "era": 3542,
         "eraTime": 0.07333333333333333,
         "totalApy": 0,
         "tvl": "0",
         "unstakingPeriod": 0.14666666666666667
       },
       "maxPoolMembers": 300,
-      "lastUpdated": 1796114781703
+      "lastUpdated": 1796115303842
     },
     "EWT___native_staking___energy_web_x": {
       "group": "EWT-EnergyWebToken",
@@ -14140,7 +14269,7 @@
         "unstakingPeriod": 48
       },
       "maxPoolMembers": 300,
-      "lastUpdated": 1796114780682
+      "lastUpdated": 1796115304548
     },
     "PAS___native_staking___paseo_assethub": {
       "group": "PAS-Paseo",
@@ -14170,7 +14299,7 @@
         "assetEarning": [
           {
             "slug": "paseo_assethub-NATIVE-PAS",
-            "apy": 1543.5699261925101
+            "apy": 1543.5687644874013
           }
         ],
         "maxCandidatePerFarmer": 16,
@@ -14184,11 +14313,11 @@
         "era": 3875,
         "eraTime": 24,
         "tvl": "565606640178448684",
-        "totalApy": 1543.5699261925101,
+        "totalApy": 1543.5687644874013,
         "unstakingPeriod": 672,
         "inflation": 3.43573
       },
-      "lastUpdated": 1796114783215
+      "lastUpdated": 1796115303454
     },
     "PAS___nomination_pool___paseo_assethub": {
       "group": "PAS-Paseo",
@@ -14218,7 +14347,7 @@
         "assetEarning": [
           {
             "slug": "paseo_assethub-NATIVE-PAS",
-            "apy": 45.72857636828433
+            "apy": 45.728575070162556
           }
         ],
         "maxCandidatePerFarmer": 1,
@@ -14232,12 +14361,12 @@
         "era": 3875,
         "eraTime": 24,
         "tvl": "565606640178448684",
-        "totalApy": 45.72857636828433,
+        "totalApy": 45.728575070162556,
         "unstakingPeriod": 672,
         "inflation": 3.43573
       },
       "maxPoolMembers": 32,
-      "lastUpdated": 1796114783212
+      "lastUpdated": 1796115303452
     },
     "VFY___native_staking___zkverify": {
       "group": "VFY-zkVerify",
@@ -14267,7 +14396,7 @@
         "assetEarning": [
           {
             "slug": "zkverify-NATIVE-VFY",
-            "apy": 34.24400202728774
+            "apy": 34.2440020342549
           }
         ],
         "maxCandidatePerFarmer": 10,
@@ -14281,11 +14410,11 @@
         "era": 1766,
         "eraTime": 6,
         "tvl": "76016080993774751335421190",
-        "totalApy": 34.24400202728774,
+        "totalApy": 34.2440020342549,
         "unstakingPeriod": 168,
         "inflation": 3.6073900000000005
       },
-      "lastUpdated": 1796114778519
+      "lastUpdated": 1796115306578
     },
     "tVFY___native_staking___zkverify_testnet": {
       "group": "zkverify_testnet-NATIVE-tVFY",
@@ -14315,7 +14444,7 @@
         "assetEarning": [
           {
             "slug": "zkverify_testnet-NATIVE-tVFY",
-            "apy": 25.51773829021675
+            "apy": 25.517738320655074
           }
         ],
         "maxCandidatePerFarmer": 10,
@@ -14329,11 +14458,11 @@
         "era": 2463,
         "eraTime": 6,
         "tvl": "99562917853362100366168064",
-        "totalApy": 25.51773829021675,
+        "totalApy": 25.517738320655074,
         "unstakingPeriod": 168,
         "inflation": 3.98659
       },
-      "lastUpdated": 1796100924937
+      "lastUpdated": 1796115301903
     },
     "KSM___native_staking___statemine": {
       "group": "KSM-Kusama",
@@ -14363,7 +14492,7 @@
         "assetEarning": [
           {
             "slug": "statemine-NATIVE-KSM",
-            "apy": 16.216690180134393
+            "apy": 16.184788316775435
           }
         ],
         "maxCandidatePerFarmer": 24,
@@ -14374,14 +14503,14 @@
           "fastUnstake": "0"
         },
         "farmerCount": 13014,
-        "era": 10341,
+        "era": 10342,
         "eraTime": 6,
-        "tvl": "8535083463085891102",
-        "totalApy": 16.216690180134393,
+        "tvl": "8549350807074555959",
+        "totalApy": 16.184788316775435,
         "unstakingPeriod": 168,
-        "inflation": 6.9375800000000005
+        "inflation": 6.94476
       },
-      "lastUpdated": 1796100926054
+      "lastUpdated": 1796115304588
     },
     "KSM___nomination_pool___statemine": {
       "group": "KSM-Kusama",
@@ -14411,7 +14540,7 @@
         "assetEarning": [
           {
             "slug": "statemine-NATIVE-KSM",
-            "apy": 16.216690180134393
+            "apy": 16.184788316775435
           }
         ],
         "maxCandidatePerFarmer": 1,
@@ -14422,14 +14551,14 @@
           "fastUnstake": "0"
         },
         "farmerCount": 0,
-        "era": 10341,
+        "era": 10342,
         "eraTime": 6,
-        "tvl": "8535083463085891102",
-        "totalApy": 16.216690180134393,
+        "tvl": "8549350807074555959",
+        "totalApy": 16.184788316775435,
         "unstakingPeriod": 168,
-        "inflation": 6.9375800000000005
+        "inflation": 6.94476
       },
-      "lastUpdated": 1796100926053
+      "lastUpdated": 1796115304398
     },
     "STAR___native_staking___dancelight": {
       "group": "dancelight-NATIVE-STAR",
@@ -14642,7 +14771,7 @@
           "netuid": 129,
           "subnetSymbol": "ඳ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -14653,17 +14782,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "231252532948",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "207584190689",
+        "totalApy": 0,
+        "upToApr": 240.33723330481993
       },
-      "lastUpdated": 1796049033075
+      "lastUpdated": 1796115333036
     },
     "TAO___subnet_staking___bittensor__subnet_130": {
       "group": "bittensor-NATIVE-TAO",
@@ -14692,7 +14822,7 @@
           "netuid": 130,
           "subnetSymbol": "ප"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -14703,17 +14833,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
-        "tvl": "180349227311",
-        "totalApy": 0
+        "unstakingPeriod": 0,
+        "tvl": "165250456496",
+        "totalApy": 0,
+        "upToApr": 433.022550293107
       },
-      "lastUpdated": 1796049033076
+      "lastUpdated": 1796115333037
     },
     "TAO___subnet_staking___bittensor__subnet_131": {
       "group": "bittensor-NATIVE-TAO",
@@ -14721,8 +14852,8 @@
       "slug": "TAO___subnet_staking___bittensor__subnet_131",
       "type": "SUBNET_STAKING",
       "metadata": {
-        "name": "Ssa 131",
-        "shortName": "Ssa 131",
+        "name": "Unidroid 131",
+        "shortName": "Unidroid 131",
         "logo": "bittensor",
         "inputAsset": "bittensor-NATIVE-TAO",
         "isAvailable": true,
@@ -14742,7 +14873,7 @@
           "netuid": 131,
           "subnetSymbol": "ඵ"
         },
-        "minValidate": "21000000"
+        "minValidate": "2100000"
       },
       "statistic": {
         "assetEarning": [
@@ -14753,17 +14884,18 @@
         "maxCandidatePerFarmer": 64,
         "maxWithdrawalRequestPerFarmer": 1,
         "earningThreshold": {
-          "join": "21000000",
+          "join": "2100000",
           "defaultUnstake": "0",
           "fastUnstake": "0"
         },
-        "eraTime": 24,
+        "eraTime": 1.2,
         "era": 0,
-        "unstakingPeriod": 1.2,
+        "unstakingPeriod": 0,
         "tvl": "132361329548",
-        "totalApy": 0
+        "totalApy": 0,
+        "upToApr": 0
       },
-      "lastUpdated": 1796049033076
+      "lastUpdated": 1796115333038
     }
   }
 }
